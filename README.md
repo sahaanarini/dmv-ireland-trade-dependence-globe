@@ -66,4 +66,3 @@ Double-click `viz/ireland_import_dependencies.html`. It works offline.
 - World Bank, World Development Indicators, NY.GDP.MKTP.CD, CC BY 4.0
 - Central Bank of the Republic of China (Taiwan), Annual Report 2024
 - Plotly for Python (MIT); world outline from sane-topojson (Natural Earth, public domain)
-- AI declaration: code and analysis developed with help from Claude (Anthropic)

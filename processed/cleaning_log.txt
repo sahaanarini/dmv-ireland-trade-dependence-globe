@@ -1,0 +1,30 @@
+[CSO] Loaded TSM14.20261126T121156.csv: 447,720 rows
+[CSO] Month text ('2025 August') parsed to dates: Aug 2025 - Sep 2026
+[CSO] Kept imports only: 223,860 rows
+[CSO] Window = latest 12 months, Oct 2025 - Sep 2026: 191,880 rows
+[CSO] Blank values (no recorded trade): 135,607 (70.7%) -> treated as 0
+[CSO] Fixed source typo 'Virign Islands, United States'
+[CSO] Pseudo-countries (ship stores, unknown partner) removed: 1.2% of import value
+[CSO] Total imports in window: EUR 160.4bn
+[CSO] 8 critical sectors (SITC 54, 79, 75, 77, 78, 51, 33, 76) = 62% of all imports
+
+[WB] Loaded API_NY.GDP.MKTP.CD_DS2_en_csv_v2_59541 (1).csv: 266 rows, years 1960-2025
+[WB] Removed 48 aggregate rows (World, EU, income groups, regions...) -> 218 economies
+[WB] Countries with GDP: {'2023': 205, '2024': 201, '2025': 187}. Using 2024: the latest year with near-full coverage
+[WB] 17 economies missing 2024 -> filled with 2023 where available; 13 still blank (excluded from the index)
+[WB] Taiwan absent from World Bank -> added from Taiwan central bank figures: US$796bn
+[WB] World GDP (sum of economies): US$113.4 trillion
+
+[JOIN] 241 CSO partner names: 173 match World Bank names exactly, 30 fixed by a mapping table (e.g. USA, Great Britain, South Korea)
+[JOIN] Still unmatched (tiny territories with no GDP): 42 names, 0.003% of critical-sector imports -> kept in totals, no index
+[JOIN] Great Britain + Northern Ireland both map to the UK: combined, because GDP is UK-wide
+
+[RESULT] Critical sectors, latest 12 months:
+  Medicines & pharmaceuticals            EUR  22.9bn  HHI 0.14  | United States 25% (x1.0); Germany 21% (x5.0); China 11% (x0.6)
+  Aircraft & other transport equipment   EUR  21.1bn  HHI 0.23  | France 35% (x12.5); United States 29% (x1.1); Germany 10% (x2.3)
+  Computers & office machines            EUR  20.6bn  HHI 0.13  | Taiwan 28% (x40.3); Viet Nam 12% (x28.7); Mexico 10% (x6.1)
+  Electrical machinery & chips           EUR  10.7bn  HHI 0.15  | Israel 32% (x65.9); China 15% (x0.9); United States 11% (x0.4)
+  Road vehicles                          EUR   7.1bn  HHI 0.11  | Germany 21% (x5.0); United Kingdom 15% (x4.6); France 13% (x4.8)
+  Organic chemicals                      EUR   6.0bn  HHI 0.17  | China 36% (x2.2); Switzerland 14% (x16.2); United States 6% (x0.2)
+  Petroleum & fuels                      EUR   5.8bn  HHI 0.18  | United States 27% (x1.0); United Kingdom 24% (x7.3); Netherlands 21% (x19.4)
+  Telecoms & phones                      EUR   5.4bn  HHI 0.14  | Taiwan 23% (x32.3); China 20% (x1.2); Thailand 15% (x31.0)

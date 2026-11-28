@@ -1,0 +1,1102 @@
+sitc,sector,supplier,iso3,value_m,share,gdp_share,dependence_index,rank
+33,Petroleum & fuels,United States,USA,1580.048346,0.270254,0.258473,1.045579,1
+33,Petroleum & fuels,United Kingdom,GBR,1390.031898,0.237753,0.032603,7.292415,2
+33,Petroleum & fuels,Netherlands,NLD,1217.448851,0.208234,0.01071,19.443719,3
+33,Petroleum & fuels,Belgium,BEL,466.985673,0.079874,0.00592,13.493246,4
+33,Petroleum & fuels,Kuwait,KWT,255.100483,0.043633,0.00142,30.737698,5
+33,Petroleum & fuels,Azerbaijan,AZE,254.739588,0.043571,0.000657,66.358453,6
+33,Petroleum & fuels,Canada,CAN,146.660947,0.025085,0.020027,1.25256,7
+33,Petroleum & fuels,United Arab Emirates,ARE,111.06791,0.018997,0.004873,3.898688,8
+33,Petroleum & fuels,Nigeria,NGA,107.353993,0.018362,0.002226,8.250705,9
+33,Petroleum & fuels,Germany,DEU,54.997013,0.009407,0.041337,0.227562,10
+33,Petroleum & fuels,Spain,ESP,48.144481,0.008235,0.015224,0.540895,11
+33,Petroleum & fuels,France,FRA,34.09527,0.005832,0.027882,0.209156,12
+33,Petroleum & fuels,Sweden,SWE,33.58903,0.005745,0.005336,1.07669,13
+33,Petroleum & fuels,China,CHN,33.061428,0.005655,0.165237,0.034223,14
+33,Petroleum & fuels,Oman,OMN,29.09655,0.004977,0.000945,5.265331,15
+33,Petroleum & fuels,Norway,NOR,16.35365,0.002797,0.004419,0.632995,16
+33,Petroleum & fuels,India,IND,16.329807,0.002793,0.033179,0.084183,17
+33,Petroleum & fuels,Turkiye,TUR,16.190079,0.002769,0.01199,0.230948,18
+33,Petroleum & fuels,Greece,GRC,8.728936,0.001493,0.002261,0.660453,19
+33,Petroleum & fuels,Singapore,SGP,7.670696,0.001312,0.005054,0.259596,20
+33,Petroleum & fuels,Italy,ITA,6.917402,0.001183,0.021027,0.056268,21
+33,Petroleum & fuels,Poland,POL,4.242715,0.000726,0.008097,0.089626,22
+33,Petroleum & fuels,Saudi Arabia,SAU,3.128802,0.000535,0.011064,0.048368,23
+33,Petroleum & fuels,Denmark,DNK,1.884546,0.000322,0.003745,0.086065,24
+33,Petroleum & fuels,"Korea, Rep.",KOR,1.034252,0.000177,0.016545,0.010692,25
+33,Petroleum & fuels,Austria,AUT,0.616659,0.000105,0.004718,0.022356,26
+33,Petroleum & fuels,Lithuania,LTU,0.237325,4.1e-05,0.000754,0.053812,27
+33,Petroleum & fuels,Japan,JPN,0.229077,3.9e-05,0.036965,0.00106,28
+33,Petroleum & fuels,Ukraine,UKR,0.147695,2.5e-05,0.001684,0.015005,29
+33,Petroleum & fuels,Switzerland,CHE,0.085756,1.5e-05,0.008557,0.001714,30
+33,Petroleum & fuels,Czechia,CZE,0.069692,1.2e-05,0.003062,0.003893,31
+33,Petroleum & fuels,Hungary,HUN,0.068431,1.2e-05,0.001966,0.005953,32
+33,Petroleum & fuels,Estonia,EST,0.041909,7e-06,0.000381,0.018839,33
+33,Petroleum & fuels,Afghanistan,AFG,0.033022,6e-06,0.000157,0.036011,34
+33,Petroleum & fuels,South Africa,ZAF,0.030928,5e-06,0.003539,0.001495,35
+33,Petroleum & fuels,Finland,FIN,0.023019,4e-06,0.002635,0.001494,36
+33,Petroleum & fuels,Luxembourg,LUX,0.017424,3e-06,0.000823,0.003622,37
+33,Petroleum & fuels,Australia,AUS,0.008678,1e-06,0.015501,9.6e-05,38
+33,Petroleum & fuels,Ceuta,,0.003888,1e-06,,,39
+33,Petroleum & fuels,Slovak Republic,SVK,0.002394,0.0,0.001243,0.000329,40
+33,Petroleum & fuels,Indonesia,IDN,0.002137,0.0,0.012318,3e-05,41
+33,Petroleum & fuels,Bulgaria,BGR,0.001942,0.0,0.001,0.000332,42
+33,Petroleum & fuels,Portugal,PRT,0.001611,0.0,0.002767,0.0001,43
+33,Petroleum & fuels,Latvia,LVA,0.00147,0.0,0.000388,0.000648,44
+33,Petroleum & fuels,British Indian Ocean Territory,,0.001464,0.0,,,45
+33,Petroleum & fuels,Taiwan,TWN,0.001406,0.0,0.007023,3.4e-05,46
+33,Petroleum & fuels,Israel,ISR,0.001055,0.0,0.004784,3.8e-05,47
+33,Petroleum & fuels,Serbia,SRB,0.000978,0.0,0.000795,0.000211,48
+33,Petroleum & fuels,Croatia,HRV,0.00063,0.0,0.00082,0.000131,49
+33,Petroleum & fuels,Thailand,THA,0.000519,0.0,0.00467,1.9e-05,50
+33,Petroleum & fuels,Philippines,PHL,0.000189,0.0,0.004073,8e-06,51
+33,Petroleum & fuels,Malaysia,MYS,0.00017,0.0,0.003725,8e-06,52
+33,Petroleum & fuels,Viet Nam,VNM,0.000164,0.0,0.004202,7e-06,53
+33,Petroleum & fuels,"Egypt, Arab Rep.",EGY,7.7e-05,0.0,0.003432,4e-06,54
+33,Petroleum & fuels,Andorra,AND,1e-05,0.0,3.6e-05,4.8e-05,55
+33,Petroleum & fuels,Uruguay,URY,9e-06,0.0,0.000726,2e-06,56
+33,Petroleum & fuels,Solomon Islands,SLB,6e-06,0.0,1.4e-05,7.5e-05,57
+33,Petroleum & fuels,Vanuatu,VUT,5e-06,0.0,1.1e-05,7.8e-05,58
+33,Petroleum & fuels,Uganda,UGA,2e-06,0.0,0.000476,1e-06,59
+33,Petroleum & fuels,Bangladesh,BGD,2e-06,0.0,0.003971,0.0,60
+33,Petroleum & fuels,Morocco,MAR,1e-06,0.0,0.001417,0.0,61
+51,Organic chemicals,China,CHN,2139.428009,0.359134,0.165237,2.173451,1
+51,Organic chemicals,Switzerland,CHE,827.645032,0.138932,0.008557,16.236427,2
+51,Organic chemicals,United States,USA,341.621332,0.057346,0.258473,0.221865,3
+51,Organic chemicals,Norway,NOR,301.750503,0.050653,0.004419,11.462807,4
+51,Organic chemicals,Netherlands,NLD,280.059548,0.047012,0.01071,4.389719,5
+51,Organic chemicals,France,FRA,274.204545,0.046029,0.027882,1.650855,6
+51,Organic chemicals,Singapore,SGP,265.962262,0.044646,0.005054,8.833659,7
+51,Organic chemicals,India,IND,242.642172,0.040731,0.033179,1.227628,8
+51,Organic chemicals,"Korea, Rep.",KOR,210.672695,0.035365,0.016545,2.137466,9
+51,Organic chemicals,Italy,ITA,149.932468,0.025168,0.021027,1.196946,10
+51,Organic chemicals,Japan,JPN,141.241172,0.023709,0.036965,0.641399,11
+51,Organic chemicals,Belgium,BEL,141.19894,0.023702,0.00592,4.004073,12
+51,Organic chemicals,Germany,DEU,135.123141,0.022682,0.041337,0.548716,13
+51,Organic chemicals,Spain,ESP,130.381434,0.021886,0.015224,1.437606,14
+51,Organic chemicals,United Kingdom,GBR,113.939713,0.019126,0.032603,0.58665,15
+51,Organic chemicals,Canada,CAN,75.176337,0.012619,0.020027,0.630119,16
+51,Organic chemicals,Israel,ISR,28.590151,0.004799,0.004784,1.003163,17
+51,Organic chemicals,Austria,AUT,23.618202,0.003965,0.004718,0.840321,18
+51,Organic chemicals,Panama,PAN,18.020811,0.003025,0.000763,3.962964,19
+51,Organic chemicals,Taiwan,TWN,15.653898,0.002628,0.007023,0.37417,20
+51,Organic chemicals,Denmark,DNK,11.332362,0.001902,0.003745,0.507925,21
+51,Organic chemicals,South Africa,ZAF,11.108418,0.001865,0.003539,0.526906,22
+51,Organic chemicals,Hungary,HUN,11.093694,0.001862,0.001966,0.947216,23
+51,Organic chemicals,Trinidad and Tobago,TTO,10.54385,0.00177,0.000226,7.826593,24
+51,Organic chemicals,Mexico,MEX,9.48584,0.001592,0.016149,0.098603,25
+51,Organic chemicals,Brazil,BRA,5.942516,0.000998,0.019284,0.051729,26
+51,Organic chemicals,Turkiye,TUR,4.123229,0.000692,0.01199,0.057725,27
+51,Organic chemicals,Argentina,ARG,4.03772,0.000678,0.005632,0.120351,28
+51,Organic chemicals,Finland,FIN,3.494409,0.000587,0.002635,0.222576,29
+51,Organic chemicals,United Arab Emirates,ARE,3.2493,0.000545,0.004873,0.111938,30
+51,Organic chemicals,Sweden,SWE,3.020547,0.000507,0.005336,0.095025,31
+51,Organic chemicals,Portugal,PRT,2.841845,0.000477,0.002767,0.172396,32
+51,Organic chemicals,Lithuania,LTU,2.541506,0.000427,0.000754,0.565571,33
+51,Organic chemicals,Ecuador,ECU,2.228794,0.000374,0.001092,0.342549,34
+51,Organic chemicals,Poland,POL,2.207898,0.000371,0.008097,0.045775,35
+51,Organic chemicals,Thailand,THA,1.811569,0.000304,0.00467,0.065113,36
+51,Organic chemicals,Indonesia,IDN,1.803685,0.000303,0.012318,0.024579,37
+51,Organic chemicals,Malaysia,MYS,1.672665,0.000281,0.003725,0.075378,38
+51,Organic chemicals,Slovak Republic,SVK,1.218526,0.000205,0.001243,0.164513,39
+51,Organic chemicals,"Egypt, Arab Rep.",EGY,0.831255,0.00014,0.003432,0.040654,40
+51,Organic chemicals,Croatia,HRV,0.687666,0.000115,0.00082,0.140722,41
+51,Organic chemicals,Qatar,QAT,0.672803,0.000113,0.001908,0.059187,42
+51,Organic chemicals,Gabon,GAB,0.603986,0.000101,0.000184,0.549987,43
+51,Organic chemicals,Estonia,EST,0.477448,8e-05,0.000381,0.210632,44
+51,Organic chemicals,Pakistan,PAK,0.325931,5.5e-05,0.00328,0.016682,45
+51,Organic chemicals,Bulgaria,BGR,0.308958,5.2e-05,0.001,0.051864,46
+51,Organic chemicals,Tunisia,TUN,0.305514,5.1e-05,0.000454,0.11307,47
+51,Organic chemicals,Peru,PER,0.294744,4.9e-05,0.002574,0.019223,48
+51,Organic chemicals,Eswatini,SWZ,0.284572,4.8e-05,4.3e-05,1.114392,49
+51,Organic chemicals,Czechia,CZE,0.247453,4.2e-05,0.003062,0.013566,50
+51,Organic chemicals,"Hong Kong SAR, China",HKG,0.236247,4e-05,0.003603,0.011008,51
+51,Organic chemicals,Ghana,GHA,0.207834,3.5e-05,0.000735,0.04748,52
+51,Organic chemicals,Greece,GRC,0.198231,3.3e-05,0.002261,0.01472,53
+51,Organic chemicals,Lebanon,LBN,0.120846,2e-05,0.000229,0.088535,54
+51,Organic chemicals,Ukraine,UKR,0.116354,2e-05,0.001684,0.011601,55
+51,Organic chemicals,Uruguay,URY,0.091096,1.5e-05,0.000726,0.021055,56
+51,Organic chemicals,New Zealand,NZL,0.08421,1.4e-05,0.002307,0.006127,57
+51,Organic chemicals,Oman,OMN,0.078305,1.3e-05,0.000945,0.013907,58
+51,Organic chemicals,Australia,AUS,0.059852,1e-05,0.015501,0.000648,59
+51,Organic chemicals,Latvia,LVA,0.058793,1e-05,0.000388,0.025424,60
+51,Organic chemicals,Saudi Arabia,SAU,0.054004,9e-06,0.011064,0.000819,61
+51,Organic chemicals,Guatemala,GTM,0.031334,5e-06,0.000999,0.005266,62
+51,Organic chemicals,Costa Rica,CRI,0.030949,5e-06,0.000853,0.006089,63
+51,Organic chemicals,Grenada,GRD,0.021045,4e-06,1.2e-05,0.296339,64
+51,Organic chemicals,Bolivia,BOL,0.020983,4e-06,0.000484,0.007275,65
+51,Organic chemicals,Madagascar,MDG,0.014175,2e-06,0.000155,0.015331,66
+51,Organic chemicals,Romania,ROU,0.013157,2e-06,0.003375,0.000654,67
+51,Organic chemicals,Solomon Islands,SLB,0.012561,2e-06,1.4e-05,0.150885,68
+51,Organic chemicals,"Macao SAR, China",MAC,0.011424,2e-06,0.000436,0.004394,69
+51,Organic chemicals,Pitcairn,,0.008054,1e-06,,,70
+51,Organic chemicals,Equatorial Guinea,GNQ,0.006528,1e-06,0.000117,0.009371,71
+51,Organic chemicals,Georgia,GEO,0.006381,1e-06,0.000302,0.003551,72
+51,Organic chemicals,Russian Federation,RUS,0.006129,1e-06,0.019289,5.3e-05,73
+51,Organic chemicals,Serbia,SRB,0.006119,1e-06,0.000795,0.001292,74
+51,Organic chemicals,Afghanistan,AFG,0.005762,1e-06,0.000157,0.006167,75
+51,Organic chemicals,Chile,CHL,0.003089,1e-06,0.002905,0.000178,76
+51,Organic chemicals,"Venezuela, RB",VEN,0.003083,1e-06,0.001064,0.000486,77
+51,Organic chemicals,Iceland,ISL,0.003016,1e-06,0.000293,0.001729,78
+51,Organic chemicals,Brunei Darussalam,BRN,0.001493,0.0,0.000135,0.001852,79
+51,Organic chemicals,Malta,MLT,0.001389,0.0,0.000221,0.001055,80
+51,Organic chemicals,Kazakhstan,KAZ,0.001234,0.0,0.002571,8.1e-05,81
+51,Organic chemicals,Philippines,PHL,0.001105,0.0,0.004073,4.6e-05,82
+51,Organic chemicals,Jordan,JOR,0.000673,0.0,0.000517,0.000218,83
+51,Organic chemicals,Armenia,ARM,0.00061,0.0,0.000229,0.000447,84
+51,Organic chemicals,Vanuatu,VUT,0.000443,0.0,1.1e-05,0.006496,85
+51,Organic chemicals,Haiti,HTI,0.000326,0.0,0.000214,0.000256,86
+51,Organic chemicals,Luxembourg,LUX,0.000284,0.0,0.000823,5.8e-05,87
+51,Organic chemicals,Burkina Faso,BFA,0.000275,0.0,0.000204,0.000226,88
+51,Organic chemicals,Morocco,MAR,0.000179,0.0,0.001417,2.1e-05,89
+51,Organic chemicals,Nigeria,NGA,0.000106,0.0,0.002226,8e-06,90
+51,Organic chemicals,Cameroon,CMR,9e-05,0.0,0.00047,3.2e-05,91
+51,Organic chemicals,Viet Nam,VNM,3.8e-05,0.0,0.004202,2e-06,92
+51,Organic chemicals,Lesotho,LSO,3.3e-05,0.0,2.1e-05,0.000265,93
+51,Organic chemicals,Bangladesh,BGD,2.8e-05,0.0,0.003971,1e-06,94
+51,Organic chemicals,"Congo, Dem. Rep.",COD,2.4e-05,0.0,0.000668,6e-06,95
+51,Organic chemicals,Angola,AGO,2.1e-05,0.0,0.000909,4e-06,96
+51,Organic chemicals,Namibia,NAM,1.1e-05,0.0,0.00012,1.5e-05,97
+51,Organic chemicals,Moldova,MDA,9e-06,0.0,0.000161,9e-06,98
+51,Organic chemicals,Paraguay,PRY,9e-06,0.0,0.000395,4e-06,99
+51,Organic chemicals,"Gambia, The",GMB,9e-06,0.0,2.1e-05,6.8e-05,100
+51,Organic chemicals,Sri Lanka,LKA,4e-06,0.0,0.000879,1e-06,101
+51,Organic chemicals,Uganda,UGA,4e-06,0.0,0.000476,2e-06,102
+51,Organic chemicals,Bahrain,BHR,4e-06,0.0,0.000417,2e-06,103
+51,Organic chemicals,St. Lucia,LCA,4e-06,0.0,2.3e-05,3.1e-05,104
+51,Organic chemicals,Kenya,KEN,4e-06,0.0,0.001062,1e-06,105
+51,Organic chemicals,North Macedonia,MKD,4e-06,0.0,0.00015,4e-06,106
+51,Organic chemicals,Gibraltar,,3e-06,0.0,,,107
+51,Organic chemicals,Mali,MLI,1e-06,0.0,0.000236,1e-06,108
+51,Organic chemicals,Ethiopia,ETH,1e-06,0.0,0.001321,0.0,109
+51,Organic chemicals,Jamaica,JAM,1e-06,0.0,0.000194,1e-06,110
+51,Organic chemicals,Botswana,BWA,0.0,0.0,0.00017,0.0,111
+51,Organic chemicals,Colombia,COL,0.0,0.0,0.00371,0.0,112
+54,Medicines & pharmaceuticals,United States,USA,5765.569503,0.25126,0.258473,0.972094,1
+54,Medicines & pharmaceuticals,Germany,DEU,4741.818958,0.206646,0.041337,4.999017,2
+54,Medicines & pharmaceuticals,China,CHN,2455.919193,0.107028,0.165237,0.647721,3
+54,Medicines & pharmaceuticals,Italy,ITA,1915.332727,0.083469,0.021027,3.969584,4
+54,Medicines & pharmaceuticals,Switzerland,CHE,1533.165321,0.066814,0.008557,7.808315,5
+54,Medicines & pharmaceuticals,United Kingdom,GBR,1149.295037,0.050086,0.032603,1.536236,6
+54,Medicines & pharmaceuticals,Netherlands,NLD,1032.05503,0.044976,0.01071,4.199631,7
+54,Medicines & pharmaceuticals,France,FRA,784.183358,0.034174,0.027882,1.225671,8
+54,Medicines & pharmaceuticals,Spain,ESP,644.958568,0.028107,0.015224,1.846196,9
+54,Medicines & pharmaceuticals,Belgium,BEL,595.102823,0.025934,0.00592,4.381114,10
+54,Medicines & pharmaceuticals,"Korea, Rep.",KOR,573.335886,0.024986,0.016545,1.510157,11
+54,Medicines & pharmaceuticals,Canada,CAN,404.816999,0.017642,0.020027,0.880892,12
+54,Medicines & pharmaceuticals,Denmark,DNK,320.195176,0.013954,0.003745,3.725769,13
+54,Medicines & pharmaceuticals,Singapore,SGP,227.105719,0.009897,0.005054,1.958261,14
+54,Medicines & pharmaceuticals,Japan,JPN,132.513111,0.005775,0.036965,0.156224,15
+54,Medicines & pharmaceuticals,Sweden,SWE,95.927595,0.00418,0.005336,0.783459,16
+54,Medicines & pharmaceuticals,Portugal,PRT,86.626978,0.003775,0.002767,1.364277,17
+54,Medicines & pharmaceuticals,India,IND,75.65555,0.003297,0.033179,0.099372,18
+54,Medicines & pharmaceuticals,Greece,GRC,55.912147,0.002437,0.002261,1.07787,19
+54,Medicines & pharmaceuticals,Austria,AUT,49.629691,0.002163,0.004718,0.458418,20
+54,Medicines & pharmaceuticals,Hungary,HUN,34.373438,0.001498,0.001966,0.761935,21
+54,Medicines & pharmaceuticals,Norway,NOR,33.323011,0.001452,0.004419,0.328632,22
+54,Medicines & pharmaceuticals,Czechia,CZE,24.856393,0.001083,0.003062,0.353761,23
+54,Medicines & pharmaceuticals,Mexico,MEX,22.309511,0.000972,0.016149,0.060204,24
+54,Medicines & pharmaceuticals,Israel,ISR,20.326433,0.000886,0.004784,0.185156,25
+54,Medicines & pharmaceuticals,Slovak Republic,SVK,19.952391,0.00087,0.001243,0.699332,26
+54,Medicines & pharmaceuticals,Slovenia,SVN,19.464194,0.000848,0.000644,1.317602,27
+54,Medicines & pharmaceuticals,Romania,ROU,18.578163,0.00081,0.003375,0.239885,28
+54,Medicines & pharmaceuticals,Poland,POL,12.681634,0.000553,0.008097,0.068257,29
+54,Medicines & pharmaceuticals,Lithuania,LTU,11.833788,0.000516,0.000754,0.683663,30
+54,Medicines & pharmaceuticals,Finland,FIN,11.730031,0.000511,0.002635,0.193966,31
+54,Medicines & pharmaceuticals,Serbia,SRB,10.56867,0.000461,0.000795,0.579503,32
+54,Medicines & pharmaceuticals,Croatia,HRV,8.632928,0.000376,0.00082,0.458632,33
+54,Medicines & pharmaceuticals,Australia,AUS,7.631563,0.000333,0.015501,0.021456,34
+54,Medicines & pharmaceuticals,Malta,MLT,7.383796,0.000322,0.000221,1.456473,35
+54,Medicines & pharmaceuticals,Bulgaria,BGR,6.564867,0.000286,0.001,0.286096,36
+54,Medicines & pharmaceuticals,Taiwan,TWN,5.585892,0.000243,0.007023,0.034663,37
+54,Medicines & pharmaceuticals,Brazil,BRA,4.257705,0.000186,0.019284,0.009622,38
+54,Medicines & pharmaceuticals,Malaysia,MYS,3.573374,0.000156,0.003725,0.041806,39
+54,Medicines & pharmaceuticals,Latvia,LVA,2.368419,0.000103,0.000388,0.265887,40
+54,Medicines & pharmaceuticals,Cyprus,CYP,2.242259,9.8e-05,0.000332,0.294309,41
+54,Medicines & pharmaceuticals,Indonesia,IDN,2.153947,9.4e-05,0.012318,0.00762,42
+54,Medicines & pharmaceuticals,Dominican Republic,DOM,2.111239,9.2e-05,0.001096,0.083914,43
+54,Medicines & pharmaceuticals,Turkiye,TUR,2.065198,9e-05,0.01199,0.007506,44
+54,Medicines & pharmaceuticals,Colombia,COL,1.586445,6.9e-05,0.00371,0.018636,45
+54,Medicines & pharmaceuticals,"Iran, Islamic Rep.",IRN,1.447387,6.3e-05,0.004193,0.015044,46
+54,Medicines & pharmaceuticals,New Zealand,NZL,1.291198,5.6e-05,0.002307,0.024391,47
+54,Medicines & pharmaceuticals,United Arab Emirates,ARE,1.091748,4.8e-05,0.004873,0.009764,48
+54,Medicines & pharmaceuticals,Eswatini,SWZ,0.931517,4.1e-05,4.3e-05,0.947018,49
+54,Medicines & pharmaceuticals,Tonga,TON,0.919819,4e-05,6e-06,7.017372,50
+54,Medicines & pharmaceuticals,Bangladesh,BGD,0.748878,3.3e-05,0.003971,0.008218,51
+54,Medicines & pharmaceuticals,Thailand,THA,0.671727,2.9e-05,0.00467,0.006268,52
+54,Medicines & pharmaceuticals,South Africa,ZAF,0.524441,2.3e-05,0.003539,0.006458,53
+54,Medicines & pharmaceuticals,Costa Rica,CRI,0.467806,2e-05,0.000853,0.023893,54
+54,Medicines & pharmaceuticals,Philippines,PHL,0.351502,1.5e-05,0.004073,0.003761,55
+54,Medicines & pharmaceuticals,"Saint Helena, Ascension and Tristan da Cunha",,0.330296,1.4e-05,,,56
+54,Medicines & pharmaceuticals,Georgia,GEO,0.253771,1.1e-05,0.000302,0.036665,57
+54,Medicines & pharmaceuticals,Argentina,ARG,0.245857,1.1e-05,0.005632,0.001902,58
+54,Medicines & pharmaceuticals,"Egypt, Arab Rep.",EGY,0.221475,1e-05,0.003432,0.002812,59
+54,Medicines & pharmaceuticals,Chile,CHL,0.199884,9e-06,0.002905,0.002999,60
+54,Medicines & pharmaceuticals,Iceland,ISL,0.189622,8e-06,0.000293,0.028225,61
+54,Medicines & pharmaceuticals,Oman,OMN,0.160863,7e-06,0.000945,0.007417,62
+54,Medicines & pharmaceuticals,Estonia,EST,0.132493,6e-06,0.000381,0.015174,63
+54,Medicines & pharmaceuticals,Liechtenstein,LIE,0.116617,5e-06,7.9e-05,0.064683,64
+54,Medicines & pharmaceuticals,Paraguay,PRY,0.103349,5e-06,0.000395,0.011411,65
+54,Medicines & pharmaceuticals,Andorra,AND,0.100848,4e-06,3.6e-05,0.123178,66
+54,Medicines & pharmaceuticals,United States Minor Outlying Islands,,0.086328,4e-06,,,67
+54,Medicines & pharmaceuticals,Saudi Arabia,SAU,0.086123,4e-06,0.011064,0.000339,68
+54,Medicines & pharmaceuticals,Russian Federation,RUS,0.07069,3e-06,0.019289,0.00016,69
+54,Medicines & pharmaceuticals,Nepal,NPL,0.067168,3e-06,0.000382,0.007663,70
+54,Medicines & pharmaceuticals,Tunisia,TUN,0.064763,3e-06,0.000454,0.006223,71
+54,Medicines & pharmaceuticals,Viet Nam,VNM,0.057404,3e-06,0.004202,0.000595,72
+54,Medicines & pharmaceuticals,Iraq,IRQ,0.049824,2e-06,0.002467,0.00088,73
+54,Medicines & pharmaceuticals,Lebanon,LBN,0.039429,2e-06,0.000229,0.007499,74
+54,Medicines & pharmaceuticals,"Hong Kong SAR, China",HKG,0.037142,2e-06,0.003603,0.000449,75
+54,Medicines & pharmaceuticals,Kenya,KEN,0.031671,1e-06,0.001062,0.001299,76
+54,Medicines & pharmaceuticals,Moldova,MDA,0.030682,1e-06,0.000161,0.008324,77
+54,Medicines & pharmaceuticals,Uruguay,URY,0.030578,1e-06,0.000726,0.001835,78
+54,Medicines & pharmaceuticals,Jordan,JOR,0.022725,1e-06,0.000517,0.001915,79
+54,Medicines & pharmaceuticals,Melilla,,0.018253,1e-06,,,80
+54,Medicines & pharmaceuticals,Armenia,ARM,0.01781,1e-06,0.000229,0.00339,81
+54,Medicines & pharmaceuticals,Honduras,HND,0.014858,1e-06,0.000326,0.001985,82
+54,Medicines & pharmaceuticals,Qatar,QAT,0.010979,0.0,0.001908,0.000251,83
+54,Medicines & pharmaceuticals,San Marino,SMR,0.010248,0.0,1.8e-05,0.024972,84
+54,Medicines & pharmaceuticals,Luxembourg,LUX,0.009369,0.0,0.000823,0.000496,85
+54,Medicines & pharmaceuticals,Sudan,SDN,0.008921,0.0,0.000438,0.000887,86
+54,Medicines & pharmaceuticals,Nigeria,NGA,0.008255,0.0,0.002226,0.000162,87
+54,Medicines & pharmaceuticals,Bosnia and Herzegovina,BIH,0.006678,0.0,0.000262,0.001109,88
+54,Medicines & pharmaceuticals,Ukraine,UKR,0.006284,0.0,0.001684,0.000163,89
+54,Medicines & pharmaceuticals,Nicaragua,NIC,0.006145,0.0,0.000174,0.001541,90
+54,Medicines & pharmaceuticals,Cameroon,CMR,0.006128,0.0,0.00047,0.000568,91
+54,Medicines & pharmaceuticals,Mauritius,MUS,0.004991,0.0,0.000132,0.001651,92
+54,Medicines & pharmaceuticals,North Macedonia,MKD,0.004762,0.0,0.00015,0.001388,93
+54,Medicines & pharmaceuticals,Namibia,NAM,0.003333,0.0,0.00012,0.001207,94
+54,Medicines & pharmaceuticals,Peru,PER,0.00314,0.0,0.002574,5.3e-05,95
+54,Medicines & pharmaceuticals,Pakistan,PAK,0.002074,0.0,0.00328,2.8e-05,96
+54,Medicines & pharmaceuticals,Ghana,GHA,0.001933,0.0,0.000735,0.000115,97
+54,Medicines & pharmaceuticals,Morocco,MAR,0.001916,0.0,0.001417,5.9e-05,98
+54,Medicines & pharmaceuticals,Kazakhstan,KAZ,0.001738,0.0,0.002571,2.9e-05,99
+54,Medicines & pharmaceuticals,Botswana,BWA,0.00147,0.0,0.00017,0.000376,100
+54,Medicines & pharmaceuticals,Sri Lanka,LKA,0.0012,0.0,0.000879,6e-05,101
+54,Medicines & pharmaceuticals,Zambia,ZMB,0.001043,0.0,0.000223,0.000204,102
+54,Medicines & pharmaceuticals,Panama,PAN,0.001013,0.0,0.000763,5.8e-05,103
+54,Medicines & pharmaceuticals,Zimbabwe,ZWE,0.000938,0.0,0.000366,0.000112,104
+54,Medicines & pharmaceuticals,Bahrain,BHR,0.000928,0.0,0.000417,9.7e-05,105
+54,Medicines & pharmaceuticals,Trinidad and Tobago,TTO,0.000919,0.0,0.000226,0.000177,106
+54,Medicines & pharmaceuticals,Sierra Leone,SLE,0.000784,0.0,6.2e-05,0.000556,107
+54,Medicines & pharmaceuticals,Suriname,SUR,0.000772,0.0,3.9e-05,0.000863,108
+54,Medicines & pharmaceuticals,Cambodia,KHM,0.000705,0.0,0.000409,7.5e-05,109
+54,Medicines & pharmaceuticals,Togo,TGO,0.000657,0.0,9.4e-05,0.000305,110
+54,Medicines & pharmaceuticals,Algeria,DZA,0.000616,0.0,0.002376,1.1e-05,111
+54,Medicines & pharmaceuticals,Afghanistan,AFG,0.000615,0.0,0.000157,0.000171,112
+54,Medicines & pharmaceuticals,Malawi,MWI,0.000554,0.0,0.0001,0.000242,113
+54,Medicines & pharmaceuticals,Ecuador,ECU,0.00048,0.0,0.001092,1.9e-05,114
+54,Medicines & pharmaceuticals,Vanuatu,VUT,0.000396,0.0,1.1e-05,0.001509,115
+54,Medicines & pharmaceuticals,Saint Barthélemy,,0.000385,0.0,,,116
+54,Medicines & pharmaceuticals,Albania,ALB,0.000378,0.0,0.000239,6.9e-05,117
+54,Medicines & pharmaceuticals,Guatemala,GTM,0.000354,0.0,0.000999,1.5e-05,118
+54,Medicines & pharmaceuticals,Jamaica,JAM,0.000332,0.0,0.000194,7.4e-05,119
+54,Medicines & pharmaceuticals,"Macao SAR, China",MAC,0.000254,0.0,0.000436,2.5e-05,120
+54,Medicines & pharmaceuticals,Ethiopia,ETH,0.000247,0.0,0.001321,8e-06,121
+54,Medicines & pharmaceuticals,Uzbekistan,UZB,0.000241,0.0,0.001071,1e-05,122
+54,Medicines & pharmaceuticals,Kuwait,KWT,0.000224,0.0,0.00142,7e-06,123
+54,Medicines & pharmaceuticals,Senegal,SEN,0.000223,0.0,0.000284,3.4e-05,124
+54,Medicines & pharmaceuticals,Guinea,GIN,0.000193,0.0,0.000221,3.8e-05,125
+54,Medicines & pharmaceuticals,St. Kitts and Nevis,KNA,0.000173,0.0,1e-05,0.00076,126
+54,Medicines & pharmaceuticals,American Samoa,,0.000171,0.0,,,127
+54,Medicines & pharmaceuticals,Bolivia,BOL,0.000152,0.0,0.000484,1.4e-05,128
+54,Medicines & pharmaceuticals,El Salvador,SLV,0.00014,0.0,0.000308,2e-05,129
+54,Medicines & pharmaceuticals,Uganda,UGA,0.000134,0.0,0.000476,1.2e-05,130
+54,Medicines & pharmaceuticals,Rwanda,RWA,0.000118,0.0,0.000133,3.8e-05,131
+54,Medicines & pharmaceuticals,Gibraltar,,9.4e-05,0.0,,,132
+54,Medicines & pharmaceuticals,Azerbaijan,AZE,9.2e-05,0.0,0.000657,6e-06,133
+54,Medicines & pharmaceuticals,"Congo, Dem. Rep.",COD,9e-05,0.0,0.000668,6e-06,134
+54,Medicines & pharmaceuticals,Cuba,,7.9e-05,0.0,,,135
+54,Medicines & pharmaceuticals,"Venezuela, RB",VEN,7.8e-05,0.0,0.001064,3e-06,136
+54,Medicines & pharmaceuticals,Belarus,BLR,7.1e-05,0.0,0.000693,4e-06,137
+54,Medicines & pharmaceuticals,Tanzania,TZA,6.6e-05,0.0,0.000699,4e-06,138
+54,Medicines & pharmaceuticals,Solomon Islands,SLB,6.2e-05,0.0,1.4e-05,0.000193,139
+54,Medicines & pharmaceuticals,Cote d'Ivoire,CIV,5.7e-05,0.0,0.000769,3e-06,140
+54,Medicines & pharmaceuticals,French Polynesia,PYF,5.7e-05,0.0,5.6e-05,4.5e-05,141
+54,Medicines & pharmaceuticals,Liberia,LBR,4.3e-05,0.0,4.2e-05,4.5e-05,142
+54,Medicines & pharmaceuticals,Niger,NER,4e-05,0.0,0.000174,1e-05,143
+54,Medicines & pharmaceuticals,Burkina Faso,BFA,3.8e-05,0.0,0.000204,8e-06,144
+54,Medicines & pharmaceuticals,British Indian Ocean Territory,,3.7e-05,0.0,,,145
+54,Medicines & pharmaceuticals,French Southern Territories,,3.1e-05,0.0,,,146
+54,Medicines & pharmaceuticals,Mali,MLI,1.7e-05,0.0,0.000236,3e-06,147
+54,Medicines & pharmaceuticals,Virgin Islands (U.S.),,1.2e-05,0.0,,,148
+54,Medicines & pharmaceuticals,Maldives,MDV,1e-05,0.0,6.2e-05,7e-06,149
+54,Medicines & pharmaceuticals,Nauru,,1e-05,0.0,,,150
+54,Medicines & pharmaceuticals,Grenada,GRD,1e-05,0.0,1.2e-05,3.6e-05,151
+54,Medicines & pharmaceuticals,Mongolia,MNG,8e-06,0.0,0.00021,2e-06,152
+54,Medicines & pharmaceuticals,Myanmar,MMR,6e-06,0.0,0.000653,0.0,153
+54,Medicines & pharmaceuticals,Burundi,BDI,4e-06,0.0,2.7e-05,7e-06,154
+54,Medicines & pharmaceuticals,St. Lucia,LCA,3e-06,0.0,2.3e-05,5e-06,155
+54,Medicines & pharmaceuticals,Benin,BEN,2e-06,0.0,0.00019,0.0,156
+54,Medicines & pharmaceuticals,Belize,BLZ,2e-06,0.0,2.8e-05,3e-06,157
+54,Medicines & pharmaceuticals,Somalia,,2e-06,0.0,,,158
+54,Medicines & pharmaceuticals,Bermuda,BMU,1e-06,0.0,8.1e-05,1e-06,159
+54,Medicines & pharmaceuticals,Kosovo,XKX,1e-06,0.0,9.9e-05,0.0,160
+75,Computers & office machines,Taiwan,TWN,5816.271506,0.282857,0.007023,40.276702,1
+75,Computers & office machines,Viet Nam,VNM,2478.601872,0.120539,0.004202,28.684612,2
+75,Computers & office machines,Mexico,MEX,2039.782417,0.099199,0.016149,6.142736,3
+75,Computers & office machines,Poland,POL,1871.987397,0.091039,0.008097,11.243865,4
+75,Computers & office machines,Malaysia,MYS,1266.569931,0.061596,0.003725,16.53592,5
+75,Computers & office machines,China,CHN,1261.879853,0.061368,0.165237,0.371392,6
+75,Computers & office machines,"Korea, Rep.",KOR,1253.075322,0.06094,0.016545,3.68325,7
+75,Computers & office machines,Thailand,THA,974.702082,0.047402,0.00467,10.149509,8
+75,Computers & office machines,Philippines,PHL,825.465176,0.040144,0.004073,9.856238,9
+75,Computers & office machines,Czechia,CZE,528.914719,0.025722,0.003062,8.400363,10
+75,Computers & office machines,Hungary,HUN,500.88407,0.024359,0.001966,12.390056,11
+75,Computers & office machines,Netherlands,NLD,476.283668,0.023163,0.01071,2.162793,12
+75,Computers & office machines,Germany,DEU,458.534858,0.022299,0.041337,0.539452,13
+75,Computers & office machines,United States,USA,315.849649,0.01536,0.258473,0.059427,14
+75,Computers & office machines,United Kingdom,GBR,184.130761,0.008955,0.032603,0.274659,15
+75,Computers & office machines,Japan,JPN,66.347164,0.003227,0.036965,0.087288,16
+75,Computers & office machines,Singapore,SGP,61.188276,0.002976,0.005054,0.588778,17
+75,Computers & office machines,India,IND,51.155051,0.002488,0.033179,0.074981,18
+75,Computers & office machines,Denmark,DNK,40.317069,0.001961,0.003745,0.523517,19
+75,Computers & office machines,Indonesia,IDN,21.098914,0.001026,0.012318,0.083296,20
+75,Computers & office machines,Canada,CAN,11.897899,0.000579,0.020027,0.028892,21
+75,Computers & office machines,France,FRA,7.053316,0.000343,0.027882,0.012302,22
+75,Computers & office machines,Italy,ITA,5.942707,0.000289,0.021027,0.013744,23
+75,Computers & office machines,Spain,ESP,5.084382,0.000247,0.015224,0.016241,24
+75,Computers & office machines,Sweden,SWE,4.651192,0.000226,0.005336,0.042391,25
+75,Computers & office machines,Switzerland,CHE,4.09921,0.000199,0.008557,0.023298,26
+75,Computers & office machines,Israel,ISR,3.808271,0.000185,0.004784,0.038712,27
+75,Computers & office machines,Romania,ROU,3.664684,0.000178,0.003375,0.052805,28
+75,Computers & office machines,Belgium,BEL,3.4364,0.000167,0.00592,0.028232,29
+75,Computers & office machines,Austria,AUT,2.79618,0.000136,0.004718,0.028822,30
+75,Computers & office machines,Portugal,PRT,1.905651,9.3e-05,0.002767,0.033491,31
+75,Computers & office machines,Bulgaria,BGR,1.881512,9.2e-05,0.001,0.091503,32
+75,Computers & office machines,"Hong Kong SAR, China",HKG,1.67742,8.2e-05,0.003603,0.022643,33
+75,Computers & office machines,Latvia,LVA,1.424714,6.9e-05,0.000388,0.178487,34
+75,Computers & office machines,Brazil,BRA,1.207874,5.9e-05,0.019284,0.003046,35
+75,Computers & office machines,South Africa,ZAF,1.152869,5.6e-05,0.003539,0.015842,36
+75,Computers & office machines,Australia,AUS,0.895542,4.4e-05,0.015501,0.00281,37
+75,Computers & office machines,Turkiye,TUR,0.745792,3.6e-05,0.01199,0.003025,38
+75,Computers & office machines,Finland,FIN,0.682474,3.3e-05,0.002635,0.012594,39
+75,Computers & office machines,Norway,NOR,0.662348,3.2e-05,0.004419,0.007289,40
+75,Computers & office machines,Luxembourg,LUX,0.533469,2.6e-05,0.000823,0.031526,41
+75,Computers & office machines,Eswatini,SWZ,0.396649,1.9e-05,4.3e-05,0.450002,42
+75,Computers & office machines,New Zealand,NZL,0.332167,1.6e-05,0.002307,0.007002,43
+75,Computers & office machines,Costa Rica,CRI,0.30911,1.5e-05,0.000853,0.017618,44
+75,Computers & office machines,Cambodia,KHM,0.306048,1.5e-05,0.000409,0.036397,45
+75,Computers & office machines,Morocco,MAR,0.265465,1.3e-05,0.001417,0.009111,46
+75,Computers & office machines,Estonia,EST,0.242644,1.2e-05,0.000381,0.031012,47
+75,Computers & office machines,Saudi Arabia,SAU,0.23403,1.1e-05,0.011064,0.001029,48
+75,Computers & office machines,Lao PDR,LAO,0.227408,1.1e-05,0.000146,0.075961,49
+75,Computers & office machines,Slovenia,SVN,0.204655,1e-05,0.000644,0.01546,50
+75,Computers & office machines,Slovak Republic,SVK,0.198168,1e-05,0.001243,0.007751,51
+75,Computers & office machines,Lithuania,LTU,0.178063,9e-06,0.000754,0.01148,52
+75,Computers & office machines,United Arab Emirates,ARE,0.150424,7e-06,0.004873,0.001501,53
+75,Computers & office machines,Malawi,MWI,0.099718,5e-06,0.0001,0.048594,54
+75,Computers & office machines,Serbia,SRB,0.088889,4e-06,0.000795,0.005439,55
+75,Computers & office machines,Croatia,HRV,0.082386,4e-06,0.00082,0.004884,56
+75,Computers & office machines,Qatar,QAT,0.074161,4e-06,0.001908,0.00189,57
+75,Computers & office machines,Iceland,ISL,0.07101,3e-06,0.000293,0.011795,58
+75,Computers & office machines,Colombia,COL,0.066111,3e-06,0.00371,0.000867,59
+75,Computers & office machines,Panama,PAN,0.063704,3e-06,0.000763,0.004059,60
+75,Computers & office machines,New Caledonia,NCL,0.059407,3e-06,7.5e-05,0.038306,61
+75,Computers & office machines,Chile,CHL,0.057025,3e-06,0.002905,0.000955,62
+75,Computers & office machines,Myanmar,MMR,0.053141,3e-06,0.000653,0.003955,63
+75,Computers & office machines,Georgia,GEO,0.047067,2e-06,0.000302,0.007589,64
+75,Computers & office machines,Greece,GRC,0.046203,2e-06,0.002261,0.000994,65
+75,Computers & office machines,Ukraine,UKR,0.040123,2e-06,0.001684,0.001159,66
+75,Computers & office machines,Tunisia,TUN,0.03191,2e-06,0.000454,0.003421,67
+75,Computers & office machines,Andorra,AND,0.026078,1e-06,3.6e-05,0.035545,68
+75,Computers & office machines,Mozambique,MOZ,0.020593,1e-06,0.000201,0.004989,69
+75,Computers & office machines,"Egypt, Arab Rep.",EGY,0.019493,1e-06,0.003432,0.000276,70
+75,Computers & office machines,Cote d'Ivoire,CIV,0.018398,1e-06,0.000769,0.001164,71
+75,Computers & office machines,Moldova,MDA,0.017678,1e-06,0.000161,0.005352,72
+75,Computers & office machines,Sierra Leone,SLE,0.01764,1e-06,6.2e-05,0.013949,73
+75,Computers & office machines,"Venezuela, RB",VEN,0.017186,1e-06,0.001064,0.000786,74
+75,Computers & office machines,Lebanon,LBN,0.016098,1e-06,0.000229,0.003417,75
+75,Computers & office machines,Nigeria,NGA,0.016086,1e-06,0.002226,0.000352,76
+75,Computers & office machines,Iraq,IRQ,0.015385,1e-06,0.002467,0.000303,77
+75,Computers & office machines,Peru,PER,0.014534,1e-06,0.002574,0.000275,78
+75,Computers & office machines,Holy See (Vatican City State),,0.012744,1e-06,,,79
+75,Computers & office machines,Maldives,MDV,0.012472,1e-06,6.2e-05,0.009736,80
+75,Computers & office machines,Rwanda,RWA,0.011976,1e-06,0.000133,0.004369,81
+75,Computers & office machines,Angola,AGO,0.011386,1e-06,0.000909,0.000609,82
+75,Computers & office machines,Namibia,NAM,0.011096,1e-06,0.00012,0.004484,83
+75,Computers & office machines,"Macao SAR, China",MAC,0.00845,0.0,0.000436,0.000942,84
+75,Computers & office machines,North Macedonia,MKD,0.007396,0.0,0.00015,0.002405,85
+75,Computers & office machines,Kenya,KEN,0.007254,0.0,0.001062,0.000332,86
+75,Computers & office machines,Armenia,ARM,0.006964,0.0,0.000229,0.001479,87
+75,Computers & office machines,Bosnia and Herzegovina,BIH,0.006483,0.0,0.000262,0.001202,88
+75,Computers & office machines,"Iran, Islamic Rep.",IRN,0.006446,0.0,0.004193,7.5e-05,89
+75,Computers & office machines,Uruguay,URY,0.004722,0.0,0.000726,0.000316,90
+75,Computers & office machines,Brunei Darussalam,BRN,0.004656,0.0,0.000135,0.001673,91
+75,Computers & office machines,Christmas Island,,0.004374,0.0,,,92
+75,Computers & office machines,Cyprus,CYP,0.004315,0.0,0.000332,0.000632,93
+75,Computers & office machines,Bangladesh,BGD,0.004267,0.0,0.003971,5.2e-05,94
+75,Computers & office machines,Afghanistan,AFG,0.004224,0.0,0.000157,0.00131,95
+75,Computers & office machines,Botswana,BWA,0.004134,0.0,0.00017,0.001182,96
+75,Computers & office machines,Tajikistan,TJK,0.004067,0.0,0.000127,0.001554,97
+75,Computers & office machines,Albania,ALB,0.003937,0.0,0.000239,0.000803,98
+75,Computers & office machines,Haiti,HTI,0.00387,0.0,0.000214,0.00088,99
+75,Computers & office machines,Vanuatu,VUT,0.00352,0.0,1.1e-05,0.01495,100
+75,Computers & office machines,French Polynesia,PYF,0.003447,0.0,5.6e-05,0.003005,101
+75,Computers & office machines,Kuwait,KWT,0.003154,0.0,0.00142,0.000108,102
+75,Computers & office machines,Pakistan,PAK,0.003114,0.0,0.00328,4.6e-05,103
+75,Computers & office machines,Dominican Republic,DOM,0.003084,0.0,0.001096,0.000137,104
+75,Computers & office machines,Oman,OMN,0.003048,0.0,0.000945,0.000157,105
+75,Computers & office machines,Virgin Islands (U.S.),,0.003038,0.0,,,106
+75,Computers & office machines,Sri Lanka,LKA,0.002869,0.0,0.000879,0.000159,107
+75,Computers & office machines,El Salvador,SLV,0.002753,0.0,0.000308,0.000435,108
+75,Computers & office machines,Mauritius,MUS,0.00226,0.0,0.000132,0.000834,109
+75,Computers & office machines,Bahrain,BHR,0.002248,0.0,0.000417,0.000262,110
+75,Computers & office machines,Kosovo,XKX,0.002213,0.0,9.9e-05,0.001089,111
+75,Computers & office machines,Uzbekistan,UZB,0.002094,0.0,0.001071,9.5e-05,112
+75,Computers & office machines,Cameroon,CMR,0.002068,0.0,0.00047,0.000214,113
+75,Computers & office machines,Ghana,GHA,0.002028,0.0,0.000735,0.000134,114
+75,Computers & office machines,Tanzania,TZA,0.002027,0.0,0.000699,0.000141,115
+75,Computers & office machines,Mali,MLI,0.001961,0.0,0.000236,0.000404,116
+75,Computers & office machines,Tonga,TON,0.001746,0.0,6e-06,0.014866,117
+75,Computers & office machines,Argentina,ARG,0.001636,0.0,0.005632,1.4e-05,118
+75,Computers & office machines,Zambia,ZMB,0.001561,0.0,0.000223,0.00034,119
+75,Computers & office machines,Jamaica,JAM,0.001477,0.0,0.000194,0.00037,120
+75,Computers & office machines,Guinea,GIN,0.001301,0.0,0.000221,0.000287,121
+75,Computers & office machines,Malta,MLT,0.001286,0.0,0.000221,0.000283,122
+75,Computers & office machines,Turkmenistan,TKM,0.001161,0.0,0.00039,0.000145,123
+75,Computers & office machines,Bermuda,BMU,0.001132,0.0,8.1e-05,0.000678,124
+75,Computers & office machines,Turks and Caicos Islands,TCA,0.000937,0.0,1.5e-05,0.00296,125
+75,Computers & office machines,Cocos Islands(or Keeling Islands),,0.000925,0.0,,,126
+75,Computers & office machines,British Virgin Islands,,0.000843,0.0,,,127
+75,Computers & office machines,Azerbaijan,AZE,0.000824,0.0,0.000657,6.1e-05,128
+75,Computers & office machines,Gabon,GAB,0.000818,0.0,0.000184,0.000216,129
+75,Computers & office machines,"Congo, Dem. Rep.",COD,0.000803,0.0,0.000668,5.8e-05,130
+75,Computers & office machines,Liechtenstein,LIE,0.000748,0.0,7.9e-05,0.000463,131
+75,Computers & office machines,Curaçao,,0.000724,0.0,,,132
+75,Computers & office machines,Ethiopia,ETH,0.000618,0.0,0.001321,2.3e-05,133
+75,Computers & office machines,Ecuador,ECU,0.000604,0.0,0.001092,2.7e-05,134
+75,Computers & office machines,Montenegro,MNE,0.000572,0.0,7.3e-05,0.000381,135
+75,Computers & office machines,Kyrgyz Republic,KGZ,0.000564,0.0,0.00016,0.000171,136
+75,Computers & office machines,Barbados,BRB,0.000482,0.0,6.7e-05,0.00035,137
+75,Computers & office machines,Russian Federation,RUS,0.000232,0.0,0.019289,1e-06,138
+75,Computers & office machines,Jordan,JOR,0.000221,0.0,0.000517,2.1e-05,139
+75,Computers & office machines,Guatemala,GTM,0.000197,0.0,0.000999,1e-05,140
+75,Computers & office machines,Mongolia,MNG,0.000189,0.0,0.00021,4.4e-05,141
+75,Computers & office machines,South Sudan,,0.000188,0.0,,,142
+75,Computers & office machines,Kiribati,KIR,0.000176,0.0,3e-06,0.002827,143
+75,Computers & office machines,Chad,TCD,0.000174,0.0,0.000176,4.8e-05,144
+75,Computers & office machines,South Georgia and South Sandwich Islands,,0.000174,0.0,,,145
+75,Computers & office machines,Timor-Leste,TLS,0.000105,0.0,1.6e-05,0.000311,146
+75,Computers & office machines,Nepal,NPL,0.000105,0.0,0.000382,1.3e-05,147
+75,Computers & office machines,Zimbabwe,ZWE,7.6e-05,0.0,0.000366,1e-05,148
+75,Computers & office machines,Niger,NER,6.5e-05,0.0,0.000174,1.8e-05,149
+75,Computers & office machines,Antigua and Barbuda,ATG,6e-05,0.0,1.9e-05,0.000152,150
+75,Computers & office machines,Cayman Islands,CYM,4.2e-05,0.0,6.9e-05,3e-05,151
+75,Computers & office machines,Solomon Islands,SLB,3.1e-05,0.0,1.4e-05,0.000109,152
+75,Computers & office machines,Nicaragua,NIC,2.8e-05,0.0,0.000174,8e-06,153
+75,Computers & office machines,Kazakhstan,KAZ,1.4e-05,0.0,0.002571,0.0,154
+75,Computers & office machines,American Samoa,,1.3e-05,0.0,,,155
+75,Computers & office machines,Algeria,DZA,1.2e-05,0.0,0.002376,0.0,156
+75,Computers & office machines,Paraguay,PRY,9e-06,0.0,0.000395,1e-06,157
+75,Computers & office machines,Djibouti,DJI,1e-06,0.0,3.7e-05,1e-06,158
+75,Computers & office machines,Togo,TGO,1e-06,0.0,9.4e-05,0.0,159
+76,Telecoms & phones,Taiwan,TWN,1230.933174,0.226527,0.007023,32.255685,1
+76,Telecoms & phones,China,CHN,1078.747924,0.19852,0.165237,1.201428,2
+76,Telecoms & phones,Thailand,THA,787.939466,0.145003,0.00467,31.047637,3
+76,Telecoms & phones,Viet Nam,VNM,699.9576,0.128812,0.004202,30.653248,4
+76,Telecoms & phones,Czechia,CZE,500.060147,0.092025,0.003062,30.053649,5
+76,Telecoms & phones,United States,USA,204.578166,0.037648,0.258473,0.145656,6
+76,Telecoms & phones,United Kingdom,GBR,170.463549,0.03137,0.032603,0.962191,7
+76,Telecoms & phones,Mexico,MEX,126.966749,0.023365,0.016149,1.446873,8
+76,Telecoms & phones,Netherlands,NLD,103.088213,0.018971,0.01071,1.771417,9
+76,Telecoms & phones,Germany,DEU,86.778241,0.01597,0.041337,0.386326,10
+76,Telecoms & phones,Malaysia,MYS,53.247781,0.009799,0.003725,2.630651,11
+76,Telecoms & phones,Singapore,SGP,50.53724,0.0093,0.005054,1.840169,12
+76,Telecoms & phones,Israel,ISR,49.135944,0.009042,0.004784,1.890079,13
+76,Telecoms & phones,India,IND,47.873268,0.00881,0.033179,0.265533,14
+76,Telecoms & phones,Poland,POL,43.850451,0.00807,0.008097,0.996665,15
+76,Telecoms & phones,Japan,JPN,23.535848,0.004331,0.036965,0.117172,16
+76,Telecoms & phones,Belgium,BEL,19.117175,0.003518,0.00592,0.594319,17
+76,Telecoms & phones,Philippines,PHL,17.315004,0.003186,0.004073,0.782344,18
+76,Telecoms & phones,Hungary,HUN,14.175547,0.002609,0.001966,1.326901,19
+76,Telecoms & phones,Sweden,SWE,13.251684,0.002439,0.005336,0.457033,20
+76,Telecoms & phones,Switzerland,CHE,10.16137,0.00187,0.008557,0.218537,21
+76,Telecoms & phones,Turkiye,TUR,9.886583,0.001819,0.01199,0.151738,22
+76,Telecoms & phones,New Zealand,NZL,7.87082,0.001448,0.002307,0.627857,23
+76,Telecoms & phones,Canada,CAN,7.258941,0.001336,0.020027,0.066702,24
+76,Telecoms & phones,France,FRA,6.954679,0.00128,0.027882,0.045903,25
+76,Telecoms & phones,Slovak Republic,SVK,6.607935,0.001216,0.001243,0.978042,26
+76,Telecoms & phones,"Hong Kong SAR, China",HKG,6.58755,0.001212,0.003603,0.336495,27
+76,Telecoms & phones,Spain,ESP,5.911897,0.001088,0.015224,0.071462,28
+76,Telecoms & phones,Italy,ITA,5.583099,0.001027,0.021027,0.048863,29
+76,Telecoms & phones,"Korea, Rep.",KOR,4.177053,0.000769,0.016545,0.046461,30
+76,Telecoms & phones,Denmark,DNK,4.052777,0.000746,0.003745,0.19914,31
+76,Telecoms & phones,Finland,FIN,3.889307,0.000716,0.002635,0.271583,32
+76,Telecoms & phones,Australia,AUS,3.262162,0.0006,0.015501,0.038729,33
+76,Telecoms & phones,Albania,ALB,2.987036,0.00055,0.000239,2.304529,34
+76,Telecoms & phones,Norway,NOR,2.327043,0.000428,0.004419,0.096911,35
+76,Telecoms & phones,Lithuania,LTU,2.326874,0.000428,0.000754,0.567668,36
+76,Telecoms & phones,Luxembourg,LUX,2.245928,0.000413,0.000823,0.502245,37
+76,Telecoms & phones,Indonesia,IDN,2.232591,0.000411,0.012318,0.033353,38
+76,Telecoms & phones,Algeria,DZA,2.170239,0.000399,0.002376,0.16809,39
+76,Telecoms & phones,Romania,ROU,2.052344,0.000378,0.003375,0.111906,40
+76,Telecoms & phones,Portugal,PRT,2.029955,0.000374,0.002767,0.135002,41
+76,Telecoms & phones,American Samoa,,2.008048,0.00037,,,42
+76,Telecoms & phones,Austria,AUT,1.700294,0.000313,0.004718,0.066321,43
+76,Telecoms & phones,Cambodia,KHM,1.220325,0.000225,0.000409,0.549172,44
+76,Telecoms & phones,Estonia,EST,1.076387,0.000198,0.000381,0.520586,45
+76,Telecoms & phones,Myanmar,MMR,0.93531,0.000172,0.000653,0.263409,46
+76,Telecoms & phones,Ukraine,UKR,0.722271,0.000133,0.001684,0.07895,47
+76,Telecoms & phones,Greece,GRC,0.649462,0.00012,0.002261,0.052871,48
+76,Telecoms & phones,Slovenia,SVN,0.564438,0.000104,0.000644,0.16135,49
+76,Telecoms & phones,Brazil,BRA,0.375979,6.9e-05,0.019284,0.003588,50
+76,Telecoms & phones,"Egypt, Arab Rep.",EGY,0.274197,5e-05,0.003432,0.014701,51
+76,Telecoms & phones,Cyprus,CYP,0.2612,4.8e-05,0.000332,0.144775,52
+76,Telecoms & phones,Bulgaria,BGR,0.256014,4.7e-05,0.001,0.047114,53
+76,Telecoms & phones,United Arab Emirates,ARE,0.227971,4.2e-05,0.004873,0.00861,54
+76,Telecoms & phones,Uganda,UGA,0.205419,3.8e-05,0.000476,0.079481,55
+76,Telecoms & phones,Croatia,HRV,0.158897,2.9e-05,0.00082,0.035647,56
+76,Telecoms & phones,South Africa,ZAF,0.155146,2.9e-05,0.003539,0.008068,57
+76,Telecoms & phones,Morocco,MAR,0.140109,2.6e-05,0.001417,0.018197,58
+76,Telecoms & phones,Latvia,LVA,0.119795,2.2e-05,0.000388,0.056791,59
+76,Telecoms & phones,Lao PDR,LAO,0.108227,2e-05,0.000146,0.136799,60
+76,Telecoms & phones,Costa Rica,CRI,0.08612,1.6e-05,0.000853,0.018574,61
+76,Telecoms & phones,Iceland,ISL,0.059299,1.1e-05,0.000293,0.037273,62
+76,Telecoms & phones,Tunisia,TUN,0.054975,1e-05,0.000454,0.022305,63
+76,Telecoms & phones,Panama,PAN,0.040811,8e-06,0.000763,0.009839,64
+76,Telecoms & phones,Honduras,HND,0.034078,6e-06,0.000326,0.019223,65
+76,Telecoms & phones,Andorra,AND,0.028467,5e-06,3.6e-05,0.146828,66
+76,Telecoms & phones,"Venezuela, RB",VEN,0.02802,5e-06,0.001064,0.004848,67
+76,Telecoms & phones,Serbia,SRB,0.023669,4e-06,0.000795,0.00548,68
+76,Telecoms & phones,North Macedonia,MKD,0.023409,4e-06,0.00015,0.028805,69
+76,Telecoms & phones,Chile,CHL,0.022064,4e-06,0.002905,0.001398,70
+76,Telecoms & phones,Uruguay,URY,0.020362,4e-06,0.000726,0.00516,71
+76,Telecoms & phones,Cote d'Ivoire,CIV,0.01838,3e-06,0.000769,0.004401,72
+76,Telecoms & phones,Djibouti,DJI,0.014586,3e-06,3.7e-05,0.073278,73
+76,Telecoms & phones,Dominican Republic,DOM,0.014456,3e-06,0.001096,0.002426,74
+76,Telecoms & phones,Comoros,COM,0.013963,3e-06,1.4e-05,0.180904,75
+76,Telecoms & phones,Cameroon,CMR,0.012545,2e-06,0.00047,0.00491,76
+76,Telecoms & phones,Argentina,ARG,0.012377,2e-06,0.005632,0.000404,77
+76,Telecoms & phones,Sierra Leone,SLE,0.012245,2e-06,6.2e-05,0.036639,78
+76,Telecoms & phones,Saudi Arabia,SAU,0.01208,2e-06,0.011064,0.000201,79
+76,Telecoms & phones,Georgia,GEO,0.009145,2e-06,0.000302,0.005579,80
+76,Telecoms & phones,Eswatini,SWZ,0.007884,1e-06,4.3e-05,0.033845,81
+76,Telecoms & phones,Lebanon,LBN,0.007416,1e-06,0.000229,0.005957,82
+76,Telecoms & phones,Liechtenstein,LIE,0.007097,1e-06,7.9e-05,0.016623,83
+76,Telecoms & phones,Nigeria,NGA,0.006227,1e-06,0.002226,0.000515,84
+76,Telecoms & phones,Barbados,BRB,0.005936,1e-06,6.7e-05,0.016298,85
+76,Telecoms & phones,Kiribati,KIR,0.004874,1e-06,3e-06,0.296312,86
+76,Telecoms & phones,Bangladesh,BGD,0.004705,1e-06,0.003971,0.000218,87
+76,Telecoms & phones,Moldova,MDA,0.00461,1e-06,0.000161,0.005281,88
+76,Telecoms & phones,Nicaragua,NIC,0.004371,1e-06,0.000174,0.004629,89
+76,Telecoms & phones,Uzbekistan,UZB,0.004267,1e-06,0.001071,0.000733,90
+76,Telecoms & phones,Jordan,JOR,0.003988,1e-06,0.000517,0.001419,91
+76,Telecoms & phones,Qatar,QAT,0.00392,1e-06,0.001908,0.000378,92
+76,Telecoms & phones,Kenya,KEN,0.003873,1e-06,0.001062,0.000671,93
+76,Telecoms & phones,Afghanistan,AFG,0.00374,1e-06,0.000157,0.004388,94
+76,Telecoms & phones,Ecuador,ECU,0.003174,1e-06,0.001092,0.000535,95
+76,Telecoms & phones,Kazakhstan,KAZ,0.003046,1e-06,0.002571,0.000218,96
+76,Telecoms & phones,Bosnia and Herzegovina,BIH,0.002217,0.0,0.000262,0.001555,97
+76,Telecoms & phones,Botswana,BWA,0.002168,0.0,0.00017,0.002345,98
+76,Telecoms & phones,Colombia,COL,0.002092,0.0,0.00371,0.000104,99
+76,Telecoms & phones,Angola,AGO,0.002048,0.0,0.000909,0.000415,100
+76,Telecoms & phones,Pakistan,PAK,0.001697,0.0,0.00328,9.5e-05,101
+76,Telecoms & phones,Guatemala,GTM,0.001562,0.0,0.000999,0.000288,102
+76,Telecoms & phones,Namibia,NAM,0.001523,0.0,0.00012,0.002329,103
+76,Telecoms & phones,Falkland Islands (Malvinas),,0.001518,0.0,,,104
+76,Telecoms & phones,"Congo, Dem. Rep.",COD,0.001463,0.0,0.000668,0.000403,105
+76,Telecoms & phones,Russian Federation,RUS,0.001231,0.0,0.019289,1.2e-05,106
+76,Telecoms & phones,Malta,MLT,0.001143,0.0,0.000221,0.000952,107
+76,Telecoms & phones,Guinea,GIN,0.001128,0.0,0.000221,0.000941,108
+76,Telecoms & phones,"Micronesia, Fed. Sts.",FSM,0.001045,0.0,4e-06,0.045307,109
+76,Telecoms & phones,Montenegro,MNE,0.000973,0.0,7.3e-05,0.002453,110
+76,Telecoms & phones,Kyrgyz Republic,KGZ,0.000813,0.0,0.00016,0.000934,111
+76,Telecoms & phones,Vanuatu,VUT,0.000741,0.0,1.1e-05,0.011902,112
+76,Telecoms & phones,Ghana,GHA,0.000704,0.0,0.000735,0.000176,113
+76,Telecoms & phones,Malawi,MWI,0.00064,0.0,0.0001,0.001179,114
+76,Telecoms & phones,Aruba,ABW,0.000605,0.0,3.7e-05,0.003027,115
+76,Telecoms & phones,Sri Lanka,LKA,0.0006,0.0,0.000879,0.000126,116
+76,Telecoms & phones,Holy See (Vatican City State),,0.000585,0.0,,,117
+76,Telecoms & phones,Chad,TCD,0.000572,0.0,0.000176,0.000599,118
+76,Telecoms & phones,Bahrain,BHR,0.000552,0.0,0.000417,0.000244,119
+76,Telecoms & phones,Jamaica,JAM,0.000513,0.0,0.000194,0.000486,120
+76,Telecoms & phones,British Virgin Islands,,0.000503,0.0,,,121
+76,Telecoms & phones,Belarus,BLR,0.000467,0.0,0.000693,0.000124,122
+76,Telecoms & phones,Mauritius,MUS,0.000408,0.0,0.000132,0.00057,123
+76,Telecoms & phones,El Salvador,SLV,0.000396,0.0,0.000308,0.000237,124
+76,Telecoms & phones,Oman,OMN,0.000381,0.0,0.000945,7.4e-05,125
+76,Telecoms & phones,Antigua and Barbuda,ATG,0.000333,0.0,1.9e-05,0.003213,126
+76,Telecoms & phones,New Caledonia,NCL,0.000332,0.0,7.5e-05,0.00081,127
+76,Telecoms & phones,Equatorial Guinea,GNQ,0.000287,0.0,0.000117,0.000452,128
+76,Telecoms & phones,British Indian Ocean Territory,,0.000268,0.0,,,129
+76,Telecoms & phones,"Iran, Islamic Rep.",IRN,0.000227,0.0,0.004193,1e-05,130
+76,Telecoms & phones,Montserrat,,0.000208,0.0,,,131
+76,Telecoms & phones,"Saint Helena, Ascension and Tristan da Cunha",,0.000191,0.0,,,132
+76,Telecoms & phones,Christmas Island,,0.000188,0.0,,,133
+76,Telecoms & phones,Bouvet Island,,0.000188,0.0,,,134
+76,Telecoms & phones,Grenada,GRD,0.000177,0.0,1.2e-05,0.002735,135
+76,Telecoms & phones,Cayman Islands,CYM,0.000167,0.0,6.9e-05,0.000449,136
+76,Telecoms & phones,Virgin Islands (U.S.),,0.000163,0.0,,,137
+76,Telecoms & phones,Kuwait,KWT,0.000144,0.0,0.00142,1.9e-05,138
+76,Telecoms & phones,"Yemen, Rep.",,0.000142,0.0,,,139
+76,Telecoms & phones,Antarctica,,9.6e-05,0.0,,,140
+76,Telecoms & phones,Paraguay,PRY,9.5e-05,0.0,0.000395,4.4e-05,141
+76,Telecoms & phones,St. Vincent and the Grenadines,VCT,7.7e-05,0.0,1e-05,0.00139,142
+76,Telecoms & phones,Trinidad and Tobago,TTO,6e-05,0.0,0.000226,4.9e-05,143
+76,Telecoms & phones,Central African Republic,CAF,5.1e-05,0.0,2.4e-05,0.000388,144
+76,Telecoms & phones,Zambia,ZMB,4.2e-05,0.0,0.000223,3.5e-05,145
+76,Telecoms & phones,Mongolia,MNG,4.2e-05,0.0,0.00021,3.7e-05,146
+76,Telecoms & phones,Senegal,SEN,3.1e-05,0.0,0.000284,2e-05,147
+76,Telecoms & phones,Peru,PER,1.9e-05,0.0,0.002574,1e-06,148
+76,Telecoms & phones,Armenia,ARM,1.4e-05,0.0,0.000229,1.1e-05,149
+76,Telecoms & phones,Greenland,GRL,1.3e-05,0.0,2.9e-05,8.2e-05,150
+76,Telecoms & phones,Solomon Islands,SLB,6e-06,0.0,1.4e-05,8.2e-05,151
+76,Telecoms & phones,Northern Mariana Islands,,6e-06,0.0,,,152
+76,Telecoms & phones,Ethiopia,ETH,5e-06,0.0,0.001321,1e-06,153
+76,Telecoms & phones,Samoa,WSM,4e-06,0.0,1e-05,7.6e-05,154
+77,Electrical machinery & chips,Israel,ISR,3357.555325,0.315126,0.004784,65.868887,1
+77,Electrical machinery & chips,China,CHN,1640.15262,0.153938,0.165237,0.931619,2
+77,Electrical machinery & chips,United States,USA,1198.332129,0.112471,0.258473,0.435134,3
+77,Electrical machinery & chips,United Kingdom,GBR,910.530894,0.085459,0.032603,2.621206,4
+77,Electrical machinery & chips,Taiwan,TWN,756.375202,0.07099,0.007023,10.108475,5
+77,Electrical machinery & chips,Germany,DEU,423.302886,0.039729,0.041337,0.961105,6
+77,Electrical machinery & chips,Netherlands,NLD,247.986966,0.023275,0.01071,2.173288,7
+77,Electrical machinery & chips,Turkiye,TUR,246.599342,0.023145,0.01199,1.930266,8
+77,Electrical machinery & chips,Italy,ITA,211.957099,0.019893,0.021027,0.946082,9
+77,Electrical machinery & chips,Malaysia,MYS,204.023973,0.019149,0.003725,5.140668,10
+77,Electrical machinery & chips,Japan,JPN,175.785848,0.016499,0.036965,0.446327,11
+77,Electrical machinery & chips,Poland,POL,118.827886,0.011153,0.008097,1.377432,12
+77,Electrical machinery & chips,Thailand,THA,104.735082,0.00983,0.00467,2.104769,13
+77,Electrical machinery & chips,Spain,ESP,96.672135,0.009073,0.015224,0.595974,14
+77,Electrical machinery & chips,Switzerland,CHE,84.605228,0.007941,0.008557,0.927995,15
+77,Electrical machinery & chips,France,FRA,82.600813,0.007753,0.027882,0.278049,16
+77,Electrical machinery & chips,Viet Nam,VNM,71.445449,0.006706,0.004202,1.595717,17
+77,Electrical machinery & chips,Philippines,PHL,54.118858,0.005079,0.004073,1.247097,18
+77,Electrical machinery & chips,Czechia,CZE,52.916396,0.004967,0.003062,1.621966,19
+77,Electrical machinery & chips,Belgium,BEL,51.739956,0.004856,0.00592,0.820349,20
+77,Electrical machinery & chips,"Korea, Rep.",KOR,50.441339,0.004734,0.016545,0.286141,21
+77,Electrical machinery & chips,Mexico,MEX,47.539856,0.004462,0.016149,0.276296,22
+77,Electrical machinery & chips,"Egypt, Arab Rep.",EGY,47.516164,0.00446,0.003432,1.299299,23
+77,Electrical machinery & chips,Portugal,PRT,44.836236,0.004208,0.002767,1.520753,24
+77,Electrical machinery & chips,India,IND,41.349324,0.003881,0.033179,0.116969,25
+77,Electrical machinery & chips,Denmark,DNK,31.604547,0.002966,0.003745,0.79201,26
+77,Electrical machinery & chips,Austria,AUT,28.054779,0.002633,0.004718,0.558094,27
+77,Electrical machinery & chips,Singapore,SGP,27.513866,0.002582,0.005054,0.510945,28
+77,Electrical machinery & chips,Indonesia,IDN,24.023302,0.002255,0.012318,0.183037,29
+77,Electrical machinery & chips,Sweden,SWE,23.239852,0.002181,0.005336,0.408777,30
+77,Electrical machinery & chips,Costa Rica,CRI,21.859215,0.002052,0.000853,2.404485,31
+77,Electrical machinery & chips,Slovak Republic,SVK,20.50926,0.001925,0.001243,1.548169,32
+77,Electrical machinery & chips,Romania,ROU,20.33592,0.001909,0.003375,0.565515,33
+77,Electrical machinery & chips,Hungary,HUN,17.839509,0.001674,0.001966,0.851644,34
+77,Electrical machinery & chips,United Arab Emirates,ARE,15.888644,0.001491,0.004873,0.306039,35
+77,Electrical machinery & chips,Canada,CAN,15.769975,0.00148,0.020027,0.073905,36
+77,Electrical machinery & chips,Finland,FIN,14.816076,0.001391,0.002635,0.527642,37
+77,Electrical machinery & chips,Slovenia,SVN,7.432409,0.000698,0.000644,1.083572,38
+77,Electrical machinery & chips,Norway,NOR,6.50695,0.000611,0.004419,0.138205,39
+77,Electrical machinery & chips,Sri Lanka,LKA,6.011245,0.000564,0.000879,0.641977,40
+77,Electrical machinery & chips,Croatia,HRV,5.936946,0.000557,0.00082,0.67928,41
+77,Electrical machinery & chips,Australia,AUS,5.88791,0.000553,0.015501,0.035651,42
+77,Electrical machinery & chips,"Hong Kong SAR, China",HKG,5.865153,0.00055,0.003603,0.152796,43
+77,Electrical machinery & chips,Cambodia,KHM,3.843563,0.000361,0.000409,0.882153,44
+77,Electrical machinery & chips,Brazil,BRA,3.349717,0.000314,0.019284,0.016303,45
+77,Electrical machinery & chips,Dominican Republic,DOM,2.673297,0.000251,0.001096,0.228835,46
+77,Electrical machinery & chips,Bulgaria,BGR,2.353781,0.000221,0.001,0.220919,47
+77,Electrical machinery & chips,Morocco,MAR,2.307239,0.000217,0.001417,0.152828,48
+77,Electrical machinery & chips,Ukraine,UKR,1.913305,0.00018,0.001684,0.106663,49
+77,Electrical machinery & chips,South Africa,ZAF,1.652685,0.000155,0.003539,0.04383,50
+77,Electrical machinery & chips,Saudi Arabia,SAU,1.638956,0.000154,0.011064,0.013903,51
+77,Electrical machinery & chips,Tunisia,TUN,1.626776,0.000153,0.000454,0.336625,52
+77,Electrical machinery & chips,Lithuania,LTU,1.419202,0.000133,0.000754,0.17658,53
+77,Electrical machinery & chips,Greece,GRC,1.266421,0.000119,0.002261,0.05258,54
+77,Electrical machinery & chips,North Macedonia,MKD,1.211988,0.000114,0.00015,0.760624,55
+77,Electrical machinery & chips,Serbia,SRB,1.16017,0.000109,0.000795,0.137005,56
+77,Electrical machinery & chips,New Zealand,NZL,0.805294,7.6e-05,0.002307,0.032762,57
+77,Electrical machinery & chips,Panama,PAN,0.742725,7e-05,0.000763,0.091322,58
+77,Electrical machinery & chips,Iceland,ISL,0.723746,6.8e-05,0.000293,0.23201,59
+77,Electrical machinery & chips,Estonia,EST,0.650046,6.1e-05,0.000381,0.160341,60
+77,Electrical machinery & chips,Sierra Leone,SLE,0.549156,5.2e-05,6.2e-05,0.838064,61
+77,Electrical machinery & chips,Luxembourg,LUX,0.484004,4.5e-05,0.000823,0.055201,62
+77,Electrical machinery & chips,Cameroon,CMR,0.412588,3.9e-05,0.00047,0.082357,63
+77,Electrical machinery & chips,Colombia,COL,0.37827,3.6e-05,0.00371,0.00957,64
+77,Electrical machinery & chips,Chile,CHL,0.239243,2.2e-05,0.002905,0.00773,65
+77,Electrical machinery & chips,Suriname,SUR,0.165888,1.6e-05,3.9e-05,0.399571,66
+77,Electrical machinery & chips,Latvia,LVA,0.154138,1.4e-05,0.000388,0.037267,67
+77,Electrical machinery & chips,Albania,ALB,0.120811,1.1e-05,0.000239,0.047536,68
+77,Electrical machinery & chips,Ceuta,,0.105062,1e-05,,,69
+77,Electrical machinery & chips,Argentina,ARG,0.102923,1e-05,0.005632,0.001715,70
+77,Electrical machinery & chips,Holy See (Vatican City State),,0.100076,9e-06,,,71
+77,Electrical machinery & chips,El Salvador,SLV,0.094818,9e-06,0.000308,0.02892,72
+77,Electrical machinery & chips,Malta,MLT,0.088078,8e-06,0.000221,0.037417,73
+77,Electrical machinery & chips,Gabon,GAB,0.0851,8e-06,0.000184,0.043327,74
+77,Electrical machinery & chips,Qatar,QAT,0.0811,8e-06,0.001908,0.003989,75
+77,Electrical machinery & chips,Armenia,ARM,0.079842,7e-06,0.000229,0.032726,76
+77,Electrical machinery & chips,"Iran, Islamic Rep.",IRN,0.068391,6e-06,0.004193,0.001531,77
+77,Electrical machinery & chips,Pakistan,PAK,0.066988,6e-06,0.00328,0.001917,78
+77,Electrical machinery & chips,Bosnia and Herzegovina,BIH,0.063404,6e-06,0.000262,0.022683,79
+77,Electrical machinery & chips,Liechtenstein,LIE,0.048828,5e-06,7.9e-05,0.058329,80
+77,Electrical machinery & chips,Mongolia,MNG,0.047351,4e-06,0.00021,0.021171,81
+77,Electrical machinery & chips,Kuwait,KWT,0.044466,4e-06,0.00142,0.00294,82
+77,Electrical machinery & chips,Russian Federation,RUS,0.043011,4e-06,0.019289,0.000209,83
+77,Electrical machinery & chips,Moldova,MDA,0.0322,3e-06,0.000161,0.018815,84
+77,Electrical machinery & chips,Nepal,NPL,0.030421,3e-06,0.000382,0.007474,85
+77,Electrical machinery & chips,Kyrgyz Republic,KGZ,0.023848,2e-06,0.00016,0.013969,86
+77,Electrical machinery & chips,Myanmar,MMR,0.023008,2e-06,0.000653,0.003305,87
+77,Electrical machinery & chips,Malawi,MWI,0.021967,2e-06,0.0001,0.020659,88
+77,Electrical machinery & chips,Andorra,AND,0.021247,2e-06,3.6e-05,0.055891,89
+77,Electrical machinery & chips,Kenya,KEN,0.019523,2e-06,0.001062,0.001725,90
+77,Electrical machinery & chips,"Macao SAR, China",MAC,0.018115,2e-06,0.000436,0.003896,91
+77,Electrical machinery & chips,Chad,TCD,0.018089,2e-06,0.000176,0.009667,92
+77,Electrical machinery & chips,Iraq,IRQ,0.018045,2e-06,0.002467,0.000687,93
+77,Electrical machinery & chips,Niger,NER,0.017907,2e-06,0.000174,0.009656,94
+77,Electrical machinery & chips,Georgia,GEO,0.017685,2e-06,0.000302,0.005503,95
+77,Electrical machinery & chips,Cyprus,CYP,0.01737,2e-06,0.000332,0.00491,96
+77,Electrical machinery & chips,Dominica,DMA,0.016156,2e-06,6e-06,0.249496,97
+77,Electrical machinery & chips,Tuvalu,TUV,0.016155,2e-06,1e-06,3.028439,98
+77,Electrical machinery & chips,Tokelau,,0.016059,2e-06,,,99
+77,Electrical machinery & chips,Saint Barthélemy,,0.014898,1e-06,,,100
+77,Electrical machinery & chips,Nicaragua,NIC,0.014508,1e-06,0.000174,0.007836,101
+77,Electrical machinery & chips,St. Lucia,LCA,0.014414,1e-06,2.3e-05,0.058863,102
+77,Electrical machinery & chips,Uruguay,URY,0.014394,1e-06,0.000726,0.00186,103
+77,Electrical machinery & chips,Oman,OMN,0.013442,1e-06,0.000945,0.001335,104
+77,Electrical machinery & chips,Namibia,NAM,0.013341,1e-06,0.00012,0.010404,105
+77,Electrical machinery & chips,St. Kitts and Nevis,KNA,0.011963,1e-06,1e-05,0.113387,106
+77,Electrical machinery & chips,Kazakhstan,KAZ,0.011763,1e-06,0.002571,0.000429,107
+77,Electrical machinery & chips,Bahrain,BHR,0.011267,1e-06,0.000417,0.002539,108
+77,Electrical machinery & chips,United States Minor Outlying Islands,,0.011113,1e-06,,,109
+77,Electrical machinery & chips,Senegal,SEN,0.010545,1e-06,0.000284,0.003487,110
+77,Electrical machinery & chips,Seychelles,SYC,0.010489,1e-06,2e-05,0.050072,111
+77,Electrical machinery & chips,Peru,PER,0.010402,1e-06,0.002574,0.000379,112
+77,Electrical machinery & chips,Trinidad and Tobago,TTO,0.01018,1e-06,0.000226,0.004225,113
+77,Electrical machinery & chips,Montenegro,MNE,0.010016,1e-06,7.3e-05,0.012878,114
+77,Electrical machinery & chips,Uzbekistan,UZB,0.00798,1e-06,0.001071,0.0007,115
+77,Electrical machinery & chips,Cote d'Ivoire,CIV,0.007109,1e-06,0.000769,0.000868,116
+77,Electrical machinery & chips,Kosovo,XKX,0.006716,1e-06,9.9e-05,0.006378,117
+77,Electrical machinery & chips,San Marino,SMR,0.005513,1e-06,1.8e-05,0.028931,118
+77,Electrical machinery & chips,Ethiopia,ETH,0.005506,1e-06,0.001321,0.000391,119
+77,Electrical machinery & chips,Lebanon,LBN,0.005451,1e-06,0.000229,0.002233,120
+77,Electrical machinery & chips,Eswatini,SWZ,0.005282,0.0,4.3e-05,0.011564,121
+77,Electrical machinery & chips,Afghanistan,AFG,0.005003,0.0,0.000157,0.002994,122
+77,Electrical machinery & chips,Timor-Leste,TLS,0.004666,0.0,1.6e-05,0.026608,123
+77,Electrical machinery & chips,Nigeria,NGA,0.004228,0.0,0.002226,0.000178,124
+77,Electrical machinery & chips,Togo,TGO,0.003978,0.0,9.4e-05,0.003976,125
+77,Electrical machinery & chips,American Samoa,,0.003575,0.0,,,126
+77,Electrical machinery & chips,Somalia,,0.003085,0.0,,,127
+77,Electrical machinery & chips,Ecuador,ECU,0.003043,0.0,0.001092,0.000262,128
+77,Electrical machinery & chips,Haiti,HTI,0.003038,0.0,0.000214,0.001333,129
+77,Electrical machinery & chips,"Venezuela, RB",VEN,0.003032,0.0,0.001064,0.000268,130
+77,Electrical machinery & chips,Belize,BLZ,0.00298,0.0,2.8e-05,0.009895,131
+77,Electrical machinery & chips,Jordan,JOR,0.002606,0.0,0.000517,0.000473,132
+77,Electrical machinery & chips,Bangladesh,BGD,0.002511,0.0,0.003971,5.9e-05,133
+77,Electrical machinery & chips,Maldives,MDV,0.002354,0.0,6.2e-05,0.003547,134
+77,Electrical machinery & chips,Bolivia,BOL,0.001841,0.0,0.000484,0.000357,135
+77,Electrical machinery & chips,Guatemala,GTM,0.001798,0.0,0.000999,0.000169,136
+77,Electrical machinery & chips,Barbados,BRB,0.00161,0.0,6.7e-05,0.002255,137
+77,Electrical machinery & chips,Honduras,HND,0.001526,0.0,0.000326,0.000439,138
+77,Electrical machinery & chips,New Caledonia,NCL,0.001483,0.0,7.5e-05,0.001846,139
+77,Electrical machinery & chips,Sudan,SDN,0.001413,0.0,0.000438,0.000303,140
+77,Electrical machinery & chips,Tonga,TON,0.001256,0.0,6e-06,0.020634,141
+77,Electrical machinery & chips,Eritrea,,0.001248,0.0,,,142
+77,Electrical machinery & chips,Virgin Islands (U.S.),,0.001193,0.0,,,143
+77,Electrical machinery & chips,Gibraltar,,0.001065,0.0,,,144
+77,Electrical machinery & chips,"Micronesia, Fed. Sts.",FSM,0.00106,0.0,4e-06,0.02345,145
+77,Electrical machinery & chips,Djibouti,DJI,0.000839,0.0,3.7e-05,0.00215,146
+77,Electrical machinery & chips,"Bonaire, Sint Eustatius and Saba",,0.000789,0.0,,,147
+77,Electrical machinery & chips,British Virgin Islands,,0.000783,0.0,,,148
+77,Electrical machinery & chips,Solomon Islands,SLB,0.00069,0.0,1.4e-05,0.004637,149
+77,Electrical machinery & chips,Zambia,ZMB,0.000662,0.0,0.000223,0.000278,150
+77,Electrical machinery & chips,Lesotho,LSO,0.000608,0.0,2.1e-05,0.002705,151
+77,Electrical machinery & chips,Vanuatu,VUT,0.000574,0.0,1.1e-05,0.004702,152
+77,Electrical machinery & chips,Jamaica,JAM,0.000558,0.0,0.000194,0.000269,153
+77,Electrical machinery & chips,Wallis and Futuna,,0.0005,0.0,,,154
+77,Electrical machinery & chips,Turks and Caicos Islands,TCA,0.000496,0.0,1.5e-05,0.003024,155
+77,Electrical machinery & chips,Aruba,ABW,0.000467,0.0,3.7e-05,0.001191,156
+77,Electrical machinery & chips,Ghana,GHA,0.00041,0.0,0.000735,5.2e-05,157
+77,Electrical machinery & chips,Cabo Verde,CPV,0.000404,0.0,2.4e-05,0.001582,158
+77,Electrical machinery & chips,St. Vincent and the Grenadines,VCT,0.000393,0.0,1e-05,0.003613,159
+77,Electrical machinery & chips,Guam,,0.00034,0.0,,,160
+77,Electrical machinery & chips,Tanzania,TZA,0.000311,0.0,0.000699,4.2e-05,161
+77,Electrical machinery & chips,Comoros,COM,0.000305,0.0,1.4e-05,0.002017,162
+77,Electrical machinery & chips,Norfolk Island,,0.000288,0.0,,,163
+77,Electrical machinery & chips,Brunei Darussalam,BRN,0.000281,0.0,0.000135,0.000195,164
+77,Electrical machinery & chips,St Pierre and Miquelon,,0.000281,0.0,,,165
+77,Electrical machinery & chips,Guinea,GIN,0.000278,0.0,0.000221,0.000118,166
+77,Electrical machinery & chips,Uganda,UGA,0.00027,0.0,0.000476,5.3e-05,167
+77,Electrical machinery & chips,Angola,AGO,0.000263,0.0,0.000909,2.7e-05,168
+77,Electrical machinery & chips,"Gambia, The",GMB,0.000252,0.0,2.1e-05,0.001116,169
+77,Electrical machinery & chips,Burkina Faso,BFA,0.000249,0.0,0.000204,0.000114,170
+77,Electrical machinery & chips,Central African Republic,CAF,0.000235,0.0,2.4e-05,0.000908,171
+77,Electrical machinery & chips,Melilla,,0.000225,0.0,,,172
+77,Electrical machinery & chips,Lao PDR,LAO,0.000211,0.0,0.000146,0.000136,173
+77,Electrical machinery & chips,South Sudan,,0.000188,0.0,,,174
+77,Electrical machinery & chips,"Saint Helena, Ascension and Tristan da Cunha",,0.000185,0.0,,,175
+77,Electrical machinery & chips,Liberia,LBR,0.000166,0.0,4.2e-05,0.00037,176
+77,Electrical machinery & chips,Algeria,DZA,0.000162,0.0,0.002376,6e-06,177
+77,Electrical machinery & chips,"Congo, Rep.",COG,0.000137,0.0,0.000139,9.3e-05,178
+77,Electrical machinery & chips,Mozambique,MOZ,0.000128,0.0,0.000201,6e-05,179
+77,Electrical machinery & chips,French Polynesia,PYF,0.00012,0.0,5.6e-05,0.000201,180
+77,Electrical machinery & chips,Botswana,BWA,0.000114,0.0,0.00017,6.3e-05,181
+77,Electrical machinery & chips,Pitcairn,,0.000112,0.0,,,182
+77,Electrical machinery & chips,Azerbaijan,AZE,9.8e-05,0.0,0.000657,1.4e-05,183
+77,Electrical machinery & chips,Papua New Guinea,PNG,9.6e-05,0.0,0.000272,3.3e-05,184
+77,Electrical machinery & chips,Christmas Island,,9.5e-05,0.0,,,185
+77,Electrical machinery & chips,"Congo, Dem. Rep.",COD,9.3e-05,0.0,0.000668,1.3e-05,186
+77,Electrical machinery & chips,Fiji,FJI,7.6e-05,0.0,5.3e-05,0.000135,187
+77,Electrical machinery & chips,Belarus,BLR,7e-05,0.0,0.000693,9e-06,188
+77,Electrical machinery & chips,Equatorial Guinea,GNQ,6.9e-05,0.0,0.000117,5.5e-05,189
+77,Electrical machinery & chips,Grenada,GRD,6.8e-05,0.0,1.2e-05,0.000535,190
+77,Electrical machinery & chips,Mauritius,MUS,6.6e-05,0.0,0.000132,4.7e-05,191
+77,Electrical machinery & chips,Mali,MLI,4.1e-05,0.0,0.000236,1.6e-05,192
+77,Electrical machinery & chips,Benin,BEN,3.8e-05,0.0,0.00019,1.9e-05,193
+77,Electrical machinery & chips,Paraguay,PRY,3.4e-05,0.0,0.000395,8e-06,194
+77,Electrical machinery & chips,Faroe Islands,FRO,3.2e-05,0.0,3.6e-05,8.3e-05,195
+77,Electrical machinery & chips,Antarctica,,2.4e-05,0.0,,,196
+77,Electrical machinery & chips,Mauritania,MRT,2.2e-05,0.0,9.6e-05,2.1e-05,197
+77,Electrical machinery & chips,Antigua and Barbuda,ATG,1.4e-05,0.0,1.9e-05,7.1e-05,198
+77,Electrical machinery & chips,Burundi,BDI,1.3e-05,0.0,2.7e-05,4.6e-05,199
+77,Electrical machinery & chips,Turkmenistan,TKM,1.3e-05,0.0,0.00039,3e-06,200
+77,Electrical machinery & chips,Samoa,WSM,9e-06,0.0,1e-05,7.8e-05,201
+77,Electrical machinery & chips,Curaçao,,8e-06,0.0,,,202
+77,Electrical machinery & chips,Cayman Islands,CYM,7e-06,0.0,6.9e-05,9e-06,203
+77,Electrical machinery & chips,Libya,LBY,1e-06,0.0,0.000428,0.0,204
+78,Road vehicles,Germany,DEU,1474.166261,0.206448,0.041337,4.994238,1
+78,Road vehicles,United Kingdom,GBR,1070.000247,0.149847,0.032603,4.596141,2
+78,Road vehicles,France,FRA,958.346716,0.134211,0.027882,4.813512,3
+78,Road vehicles,Japan,JPN,717.877098,0.100534,0.036965,2.71971,4
+78,Road vehicles,"Korea, Rep.",KOR,399.817717,0.055992,0.016545,3.384217,5
+78,Road vehicles,Czechia,CZE,387.057408,0.054205,0.003062,17.702308,6
+78,Road vehicles,Turkiye,TUR,326.174409,0.045679,0.01199,3.809589,7
+78,Road vehicles,China,CHN,307.991597,0.043132,0.165237,0.261033,8
+78,Road vehicles,Netherlands,NLD,296.633837,0.041542,0.01071,3.878932,9
+78,Road vehicles,Spain,ESP,181.610707,0.025433,0.015224,1.670593,10
+78,Road vehicles,Belgium,BEL,164.708458,0.023066,0.00592,3.896652,11
+78,Road vehicles,Slovak Republic,SVK,143.269532,0.020064,0.001243,16.137086,12
+78,Road vehicles,Sweden,SWE,136.99626,0.019186,0.005336,3.595544,13
+78,Road vehicles,Romania,ROU,102.703771,0.014383,0.003375,4.261567,14
+78,Road vehicles,Poland,POL,89.388498,0.012518,0.008097,1.546096,15
+78,Road vehicles,Italy,ITA,59.877474,0.008385,0.021027,0.398793,16
+78,Road vehicles,Morocco,MAR,55.397046,0.007758,0.001417,5.475183,17
+78,Road vehicles,South Africa,ZAF,34.008729,0.004763,0.003539,1.345787,18
+78,Road vehicles,Portugal,PRT,29.745185,0.004166,0.002767,1.50539,19
+78,Road vehicles,Mexico,MEX,28.216592,0.003952,0.016149,0.244695,20
+78,Road vehicles,United States,USA,28.190171,0.003948,0.258473,0.015274,21
+78,Road vehicles,Hungary,HUN,27.990434,0.00392,0.001966,1.993828,22
+78,Road vehicles,India,IND,18.603678,0.002605,0.033179,0.078524,23
+78,Road vehicles,Thailand,THA,17.610904,0.002466,0.00467,0.528077,24
+78,Road vehicles,"Egypt, Arab Rep.",EGY,16.706107,0.00234,0.003432,0.681626,25
+78,Road vehicles,Taiwan,TWN,9.279128,0.001299,0.007023,0.185037,26
+78,Road vehicles,Finland,FIN,8.105426,0.001135,0.002635,0.43071,27
+78,Road vehicles,Austria,AUT,6.207483,0.000869,0.004718,0.184255,28
+78,Road vehicles,Denmark,DNK,6.162343,0.000863,0.003745,0.230425,29
+78,Road vehicles,Serbia,SRB,6.135025,0.000859,0.000795,1.081023,30
+78,Road vehicles,Indonesia,IDN,2.775572,0.000389,0.012318,0.031554,31
+78,Road vehicles,Australia,AUS,2.477136,0.000347,0.015501,0.02238,32
+78,Road vehicles,Singapore,SGP,2.362372,0.000331,0.005054,0.06546,33
+78,Road vehicles,Canada,CAN,2.309996,0.000324,0.020027,0.016153,34
+78,Road vehicles,Sri Lanka,LKA,1.87613,0.000263,0.000879,0.298965,35
+78,Road vehicles,Cambodia,KHM,1.793593,0.000251,0.000409,0.614238,36
+78,Road vehicles,Norway,NOR,1.762256,0.000247,0.004419,0.055849,37
+78,Road vehicles,Bangladesh,BGD,1.720449,0.000241,0.003971,0.060674,38
+78,Road vehicles,Lithuania,LTU,1.528135,0.000214,0.000754,0.283702,39
+78,Road vehicles,Luxembourg,LUX,1.50563,0.000211,0.000823,0.256223,40
+78,Road vehicles,Tunisia,TUN,1.339425,0.000188,0.000454,0.413562,41
+78,Road vehicles,Switzerland,CHE,1.317491,0.000185,0.008557,0.021563,42
+78,Road vehicles,Brazil,BRA,1.050716,0.000147,0.019284,0.007631,43
+78,Road vehicles,Latvia,LVA,1.018052,0.000143,0.000388,0.367276,44
+78,Road vehicles,Viet Nam,VNM,0.999282,0.00014,0.004202,0.033302,45
+78,Road vehicles,"Hong Kong SAR, China",HKG,0.808885,0.000113,0.003603,0.031443,46
+78,Road vehicles,Bulgaria,BGR,0.708439,9.9e-05,0.001,0.099214,47
+78,Road vehicles,Malaysia,MYS,0.639727,9e-05,0.003725,0.024051,48
+78,Road vehicles,Estonia,EST,0.607162,8.5e-05,0.000381,0.223464,49
+78,Road vehicles,New Zealand,NZL,0.54423,7.6e-05,0.002307,0.033037,50
+78,Road vehicles,Nicaragua,NIC,0.437863,6.1e-05,0.000174,0.352891,51
+78,Road vehicles,United Arab Emirates,ARE,0.33257,4.7e-05,0.004873,0.009558,52
+78,Road vehicles,Slovenia,SVN,0.289995,4.1e-05,0.000644,0.063084,53
+78,Road vehicles,Israel,ISR,0.252002,3.5e-05,0.004784,0.007377,54
+78,Road vehicles,Pakistan,PAK,0.164275,2.3e-05,0.00328,0.007015,55
+78,Road vehicles,Greece,GRC,0.163699,2.3e-05,0.002261,0.010141,56
+78,Road vehicles,Philippines,PHL,0.152084,2.1e-05,0.004073,0.005229,57
+78,Road vehicles,Saudi Arabia,SAU,0.094639,1.3e-05,0.011064,0.001198,58
+78,Road vehicles,Sudan,SDN,0.076055,1.1e-05,0.000438,0.024305,59
+78,Road vehicles,Ceuta,,0.062216,9e-06,,,60
+78,Road vehicles,Ukraine,UKR,0.057868,8e-06,0.001684,0.004814,61
+78,Road vehicles,Uruguay,URY,0.046644,7e-06,0.000726,0.008994,62
+78,Road vehicles,Croatia,HRV,0.04621,6e-06,0.00082,0.007889,63
+78,Road vehicles,Mongolia,MNG,0.025409,4e-06,0.00021,0.016951,64
+78,Road vehicles,Honduras,HND,0.02463,3e-06,0.000326,0.010573,65
+78,Road vehicles,Mali,MLI,0.024275,3e-06,0.000236,0.014399,66
+78,Road vehicles,Argentina,ARG,0.02407,3e-06,0.005632,0.000599,67
+78,Road vehicles,Ecuador,ECU,0.016825,2e-06,0.001092,0.002157,68
+78,Road vehicles,Afghanistan,AFG,0.016436,2e-06,0.000157,0.014675,69
+78,Road vehicles,North Macedonia,MKD,0.016247,2e-06,0.00015,0.015214,70
+78,Road vehicles,Kazakhstan,KAZ,0.014297,2e-06,0.002571,0.000779,71
+78,Road vehicles,Saint Barthélemy,,0.012018,2e-06,,,72
+78,Road vehicles,Gabon,GAB,0.010422,1e-06,0.000184,0.007917,73
+78,Road vehicles,Melilla,,0.010086,1e-06,,,74
+78,Road vehicles,Tokelau,,0.00984,1e-06,,,75
+78,Road vehicles,Lebanon,LBN,0.009003,1e-06,0.000229,0.005503,76
+78,Road vehicles,Cote d'Ivoire,CIV,0.009,1e-06,0.000769,0.00164,77
+78,Road vehicles,Myanmar,MMR,0.007461,1e-06,0.000653,0.001599,78
+78,Road vehicles,Qatar,QAT,0.006988,1e-06,0.001908,0.000513,79
+78,Road vehicles,Kuwait,KWT,0.006932,1e-06,0.00142,0.000684,80
+78,Road vehicles,Bosnia and Herzegovina,BIH,0.006459,1e-06,0.000262,0.003448,81
+78,Road vehicles,Kyrgyz Republic,KGZ,0.006243,1e-06,0.00016,0.005457,82
+78,Road vehicles,Colombia,COL,0.004976,1e-06,0.00371,0.000188,83
+78,Road vehicles,Burkina Faso,BFA,0.004833,1e-06,0.000204,0.003316,84
+78,Road vehicles,Malta,MLT,0.004641,1e-06,0.000221,0.002942,85
+78,Road vehicles,French Polynesia,PYF,0.004549,1e-06,5.6e-05,0.011419,86
+78,Road vehicles,Jordan,JOR,0.002914,0.0,0.000517,0.000789,87
+78,Road vehicles,Eswatini,SWZ,0.00263,0.0,4.3e-05,0.008593,88
+78,Road vehicles,Bahrain,BHR,0.00246,0.0,0.000417,0.000827,89
+78,Road vehicles,Cuba,,0.00202,0.0,,,90
+78,Road vehicles,Costa Rica,CRI,0.001965,0.0,0.000853,0.000322,91
+78,Road vehicles,Tanzania,TZA,0.001931,0.0,0.000699,0.000387,92
+78,Road vehicles,Peru,PER,0.001528,0.0,0.002574,8.3e-05,93
+78,Road vehicles,Lao PDR,LAO,0.001446,0.0,0.000146,0.001391,94
+78,Road vehicles,St. Vincent and the Grenadines,VCT,0.00142,0.0,1e-05,0.019479,95
+78,Road vehicles,San Marino,SMR,0.001396,0.0,1.8e-05,0.010934,96
+78,Road vehicles,Cyprus,CYP,0.001336,0.0,0.000332,0.000564,97
+78,Road vehicles,Georgia,GEO,0.001312,0.0,0.000302,0.000609,98
+78,Road vehicles,Russian Federation,RUS,0.00127,0.0,0.019289,9e-06,99
+78,Road vehicles,Albania,ALB,0.001047,0.0,0.000239,0.000615,100
+78,Road vehicles,Kenya,KEN,0.001014,0.0,0.001062,0.000134,101
+78,Road vehicles,Liechtenstein,LIE,0.000851,0.0,7.9e-05,0.001518,102
+78,Road vehicles,Algeria,DZA,0.000829,0.0,0.002376,4.9e-05,103
+78,Road vehicles,Dominican Republic,DOM,0.000706,0.0,0.001096,9e-05,104
+78,Road vehicles,Montenegro,MNE,0.000703,0.0,7.3e-05,0.001348,105
+78,Road vehicles,Nigeria,NGA,0.000636,0.0,0.002226,4e-05,106
+78,Road vehicles,Chile,CHL,0.000631,0.0,0.002905,3e-05,107
+78,Road vehicles,Seychelles,SYC,0.000605,0.0,2e-05,0.004312,108
+78,Road vehicles,Kosovo,XKX,0.000561,0.0,9.9e-05,0.000795,109
+78,Road vehicles,Panama,PAN,0.000531,0.0,0.000763,9.7e-05,110
+78,Road vehicles,"Micronesia, Fed. Sts.",FSM,0.000511,0.0,4e-06,0.01686,111
+78,Road vehicles,Paraguay,PRY,0.00043,0.0,0.000395,0.000153,112
+78,Road vehicles,Moldova,MDA,0.000413,0.0,0.000161,0.00036,113
+78,Road vehicles,Samoa,WSM,0.000385,0.0,1e-05,0.005197,114
+78,Road vehicles,Sierra Leone,SLE,0.000376,0.0,6.2e-05,0.000856,115
+78,Road vehicles,Namibia,NAM,0.000352,0.0,0.00012,0.000409,116
+78,Road vehicles,Andorra,AND,0.000306,0.0,3.6e-05,0.001203,117
+78,Road vehicles,Ghana,GHA,0.000302,0.0,0.000735,5.8e-05,118
+78,Road vehicles,Belarus,BLR,0.000299,0.0,0.000693,6e-05,119
+78,Road vehicles,Djibouti,DJI,0.000258,0.0,3.7e-05,0.000986,120
+78,Road vehicles,Tuvalu,TUV,0.000235,0.0,1e-06,0.065675,121
+78,Road vehicles,Jamaica,JAM,0.000216,0.0,0.000194,0.000156,122
+78,Road vehicles,Vanuatu,VUT,0.000206,0.0,1.1e-05,0.002521,123
+78,Road vehicles,"Macao SAR, China",MAC,0.000196,0.0,0.000436,6.3e-05,124
+78,Road vehicles,Cayman Islands,CYM,0.000174,0.0,6.9e-05,0.000355,125
+78,Road vehicles,"Bahamas, The",BHS,0.000169,0.0,0.00014,0.00017,126
+78,Road vehicles,"Congo, Rep.",COG,0.000138,0.0,0.000139,0.000139,127
+78,Road vehicles,"Venezuela, RB",VEN,0.000136,0.0,0.001064,1.8e-05,128
+78,Road vehicles,Iceland,ISL,0.000129,0.0,0.000293,6.2e-05,129
+78,Road vehicles,Guam,,0.000128,0.0,,,130
+78,Road vehicles,Mauritius,MUS,0.000118,0.0,0.000132,0.000125,131
+78,Road vehicles,American Samoa,,0.000114,0.0,,,132
+78,Road vehicles,Barbados,BRB,0.000109,0.0,6.7e-05,0.000227,133
+78,Road vehicles,Niue,,0.000108,0.0,,,134
+78,Road vehicles,Tajikistan,TJK,0.000107,0.0,0.000127,0.000117,135
+78,Road vehicles,Antigua and Barbuda,ATG,0.000105,0.0,1.9e-05,0.000773,136
+78,Road vehicles,"Yemen, Rep.",,0.0001,0.0,,,137
+78,Road vehicles,Botswana,BWA,8.2e-05,0.0,0.00017,6.8e-05,138
+78,Road vehicles,Zambia,ZMB,7.7e-05,0.0,0.000223,4.8e-05,139
+78,Road vehicles,"Congo, Dem. Rep.",COD,6.5e-05,0.0,0.000668,1.4e-05,140
+78,Road vehicles,Senegal,SEN,6.4e-05,0.0,0.000284,3.2e-05,141
+78,Road vehicles,Nepal,NPL,6.1e-05,0.0,0.000382,2.3e-05,142
+78,Road vehicles,British Virgin Islands,,5.9e-05,0.0,,,143
+78,Road vehicles,"Iran, Islamic Rep.",IRN,5.8e-05,0.0,0.004193,2e-06,144
+78,Road vehicles,Sao Tome and Principe,STP,5.5e-05,0.0,7e-06,0.001053,145
+78,Road vehicles,Trinidad and Tobago,TTO,5.4e-05,0.0,0.000226,3.3e-05,146
+78,Road vehicles,Uzbekistan,UZB,5.3e-05,0.0,0.001071,7e-06,147
+78,Road vehicles,Armenia,ARM,5e-05,0.0,0.000229,3.1e-05,148
+78,Road vehicles,Oman,OMN,4.8e-05,0.0,0.000945,7e-06,149
+78,Road vehicles,Uganda,UGA,4.6e-05,0.0,0.000476,1.4e-05,150
+78,Road vehicles,Christmas Island,,3.9e-05,0.0,,,151
+78,Road vehicles,Bolivia,BOL,2.3e-05,0.0,0.000484,7e-06,152
+78,Road vehicles,Bhutan,BTN,2.2e-05,0.0,3e-05,0.000103,153
+78,Road vehicles,South Georgia and South Sandwich Islands,,2.1e-05,0.0,,,154
+78,Road vehicles,Nauru,,2e-05,0.0,,,155
+78,Road vehicles,El Salvador,SLV,2e-05,0.0,0.000308,9e-06,156
+78,Road vehicles,Solomon Islands,SLB,1.7e-05,0.0,1.4e-05,0.000174,157
+78,Road vehicles,Suriname,SUR,1.7e-05,0.0,3.9e-05,6e-05,158
+78,Road vehicles,Equatorial Guinea,GNQ,1.2e-05,0.0,0.000117,1.4e-05,159
+78,Road vehicles,Chad,TCD,7e-06,0.0,0.000176,5e-06,160
+78,Road vehicles,Mauritania,MRT,6e-06,0.0,9.6e-05,9e-06,161
+78,Road vehicles,Haiti,HTI,6e-06,0.0,0.000214,4e-06,162
+79,Aircraft & other transport equipment,France,FRA,7341.96574,0.347344,0.027882,12.457626,1
+79,Aircraft & other transport equipment,United States,USA,6196.050715,0.293132,0.258473,1.13409,2
+79,Aircraft & other transport equipment,Germany,DEU,2016.297616,0.09539,0.041337,2.307602,3
+79,Aircraft & other transport equipment,China,CHN,1820.394662,0.086122,0.165237,0.521202,4
+79,Aircraft & other transport equipment,Canada,CAN,1670.390281,0.079025,0.020027,3.945921,5
+79,Aircraft & other transport equipment,Japan,JPN,841.430582,0.039808,0.036965,1.076897,6
+79,Aircraft & other transport equipment,United Kingdom,GBR,387.390455,0.018327,0.032603,0.562137,7
+79,Aircraft & other transport equipment,Malaysia,MYS,259.94177,0.012298,0.003725,3.301421,8
+79,Aircraft & other transport equipment,Italy,ITA,125.076328,0.005917,0.021027,0.281412,9
+79,Aircraft & other transport equipment,Brazil,BRA,118.153208,0.00559,0.019284,0.289869,10
+79,Aircraft & other transport equipment,Spain,ESP,116.674614,0.00552,0.015224,0.362568,11
+79,Aircraft & other transport equipment,India,IND,56.545339,0.002675,0.033179,0.080628,12
+79,Aircraft & other transport equipment,Australia,AUS,53.273186,0.00252,0.015501,0.162593,13
+79,Aircraft & other transport equipment,Turkiye,TUR,36.961814,0.001749,0.01199,0.145836,14
+79,Aircraft & other transport equipment,Switzerland,CHE,24.887633,0.001177,0.008557,0.1376,15
+79,Aircraft & other transport equipment,Netherlands,NLD,18.44483,0.000873,0.01071,0.08148,16
+79,Aircraft & other transport equipment,Belgium,BEL,15.889505,0.000752,0.00592,0.12699,17
+79,Aircraft & other transport equipment,Poland,POL,10.037117,0.000475,0.008097,0.058647,18
+79,Aircraft & other transport equipment,Denmark,DNK,6.690825,0.000317,0.003745,0.084518,19
+79,Aircraft & other transport equipment,Austria,AUT,3.780361,0.000179,0.004718,0.037907,20
+79,Aircraft & other transport equipment,Finland,FIN,3.487809,0.000165,0.002635,0.06261,21
+79,Aircraft & other transport equipment,Mexico,MEX,3.254038,0.000154,0.016149,0.009533,22
+79,Aircraft & other transport equipment,Lithuania,LTU,2.040105,9.7e-05,0.000754,0.127949,23
+79,Aircraft & other transport equipment,Slovenia,SVN,1.008799,4.8e-05,0.000644,0.074134,24
+79,Aircraft & other transport equipment,Thailand,THA,0.802174,3.8e-05,0.00467,0.008126,25
+79,Aircraft & other transport equipment,"Korea, Rep.",KOR,0.744115,3.5e-05,0.016545,0.002128,26
+79,Aircraft & other transport equipment,Singapore,SGP,0.608446,2.9e-05,0.005054,0.005695,27
+79,Aircraft & other transport equipment,Norway,NOR,0.573978,2.7e-05,0.004419,0.006145,28
+79,Aircraft & other transport equipment,Croatia,HRV,0.465269,2.2e-05,0.00082,0.026833,29
+79,Aircraft & other transport equipment,United Arab Emirates,ARE,0.461479,2.2e-05,0.004873,0.004481,30
+79,Aircraft & other transport equipment,Ukraine,UKR,0.383092,1.8e-05,0.001684,0.010765,31
+79,Aircraft & other transport equipment,Philippines,PHL,0.370982,1.8e-05,0.004073,0.004309,32
+79,Aircraft & other transport equipment,Jamaica,JAM,0.274592,1.3e-05,0.000194,0.066889,33
+79,Aircraft & other transport equipment,Bosnia and Herzegovina,BIH,0.242848,1.1e-05,0.000262,0.043793,34
+79,Aircraft & other transport equipment,Niger,NER,0.22811,1.1e-05,0.000174,0.062,35
+79,Aircraft & other transport equipment,New Zealand,NZL,0.194843,9e-06,0.002307,0.003996,36
+79,Aircraft & other transport equipment,Estonia,EST,0.18802,9e-06,0.000381,0.023377,37
+79,Aircraft & other transport equipment,Ethiopia,ETH,0.182892,9e-06,0.001321,0.00655,38
+79,Aircraft & other transport equipment,Czechia,CZE,0.155046,7e-06,0.003062,0.002396,39
+79,Aircraft & other transport equipment,Viet Nam,VNM,0.154739,7e-06,0.004202,0.001742,40
+79,Aircraft & other transport equipment,Sweden,SWE,0.142539,7e-06,0.005336,0.001264,41
+79,Aircraft & other transport equipment,South Africa,ZAF,0.140112,7e-06,0.003539,0.001873,42
+79,Aircraft & other transport equipment,Hungary,HUN,0.116859,6e-06,0.001966,0.002812,43
+79,Aircraft & other transport equipment,Morocco,MAR,0.108783,5e-06,0.001417,0.003632,44
+79,Aircraft & other transport equipment,Colombia,COL,0.10448,5e-06,0.00371,0.001332,45
+79,Aircraft & other transport equipment,Portugal,PRT,0.091366,4e-06,0.002767,0.001562,46
+79,Aircraft & other transport equipment,Israel,ISR,0.079257,4e-06,0.004784,0.000784,47
+79,Aircraft & other transport equipment,Bulgaria,BGR,0.073513,3e-06,0.001,0.003478,48
+79,Aircraft & other transport equipment,Taiwan,TWN,0.054507,3e-06,0.007023,0.000367,49
+79,Aircraft & other transport equipment,Jordan,JOR,0.05185,2e-06,0.000517,0.004743,50
+79,Aircraft & other transport equipment,"Hong Kong SAR, China",HKG,0.050357,2e-06,0.003603,0.000661,51
+79,Aircraft & other transport equipment,Bahrain,BHR,0.044009,2e-06,0.000417,0.004999,52
+79,Aircraft & other transport equipment,Tunisia,TUN,0.039167,2e-06,0.000454,0.004085,53
+79,Aircraft & other transport equipment,Sri Lanka,LKA,0.034959,2e-06,0.000879,0.001882,54
+79,Aircraft & other transport equipment,Saudi Arabia,SAU,0.030068,1e-06,0.011064,0.000129,55
+79,Aircraft & other transport equipment,Greece,GRC,0.028348,1e-06,0.002261,0.000593,56
+79,Aircraft & other transport equipment,Indonesia,IDN,0.025523,1e-06,0.012318,9.8e-05,57
+79,Aircraft & other transport equipment,Qatar,QAT,0.023769,1e-06,0.001908,0.000589,58
+79,Aircraft & other transport equipment,Iceland,ISL,0.011223,1e-06,0.000293,0.001814,59
+79,Aircraft & other transport equipment,Rwanda,RWA,0.010541,0.0,0.000133,0.003741,60
+79,Aircraft & other transport equipment,Dominican Republic,DOM,0.010535,0.0,0.001096,0.000455,61
+79,Aircraft & other transport equipment,Uruguay,URY,0.009414,0.0,0.000726,0.000613,62
+79,Aircraft & other transport equipment,Slovak Republic,SVK,0.006115,0.0,0.001243,0.000233,63
+79,Aircraft & other transport equipment,Pakistan,PAK,0.006059,0.0,0.00328,8.7e-05,64
+79,Aircraft & other transport equipment,Barbados,BRB,0.005418,0.0,6.7e-05,0.003824,65
+79,Aircraft & other transport equipment,Mozambique,MOZ,0.004357,0.0,0.000201,0.001027,66
+79,Aircraft & other transport equipment,Virgin Islands (U.S.),,0.003557,0.0,,,67
+79,Aircraft & other transport equipment,"Egypt, Arab Rep.",EGY,0.00285,0.0,0.003432,3.9e-05,68
+79,Aircraft & other transport equipment,Malta,MLT,0.002843,0.0,0.000221,0.000609,69
+79,Aircraft & other transport equipment,Romania,ROU,0.002137,0.0,0.003375,3e-05,70
+79,Aircraft & other transport equipment,Uganda,UGA,0.001644,0.0,0.000476,0.000164,71
+79,Aircraft & other transport equipment,Latvia,LVA,0.00155,0.0,0.000388,0.000189,72
+79,Aircraft & other transport equipment,Costa Rica,CRI,0.001012,0.0,0.000853,5.6e-05,73
+79,Aircraft & other transport equipment,Tajikistan,TJK,0.000862,0.0,0.000127,0.00032,74
+79,Aircraft & other transport equipment,Nigeria,NGA,0.000742,0.0,0.002226,1.6e-05,75
+79,Aircraft & other transport equipment,United States Minor Outlying Islands,,0.000603,0.0,,,76
+79,Aircraft & other transport equipment,Turks and Caicos Islands,TCA,0.000556,0.0,1.5e-05,0.001709,77
+79,Aircraft & other transport equipment,Bhutan,BTN,0.000502,0.0,3e-05,0.000805,78
+79,Aircraft & other transport equipment,Cyprus,CYP,0.000408,0.0,0.000332,5.8e-05,79
+79,Aircraft & other transport equipment,Papua New Guinea,PNG,0.000257,0.0,0.000272,4.5e-05,80
+79,Aircraft & other transport equipment,Tokelau,,0.00018,0.0,,,81
+79,Aircraft & other transport equipment,Malawi,MWI,7.6e-05,0.0,0.0001,3.6e-05,82
+79,Aircraft & other transport equipment,Azerbaijan,AZE,5e-05,0.0,0.000657,4e-06,83
+79,Aircraft & other transport equipment,Gabon,GAB,5e-05,0.0,0.000184,1.3e-05,84
+79,Aircraft & other transport equipment,Vanuatu,VUT,2.7e-05,0.0,1.1e-05,0.000111,85
+79,Aircraft & other transport equipment,Kenya,KEN,2.6e-05,0.0,0.001062,1e-06,86
+79,Aircraft & other transport equipment,Solomon Islands,SLB,4e-06,0.0,1.4e-05,1.5e-05,87
+79,Aircraft & other transport equipment,Eswatini,SWZ,1e-06,0.0,4.3e-05,1e-06,88
+79,Aircraft & other transport equipment,Bangladesh,BGD,0.0,0.0,0.003971,0.0,89

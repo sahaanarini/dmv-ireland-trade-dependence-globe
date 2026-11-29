@@ -275,15 +275,18 @@ fig = go.Figure(data=[ireland_fill] + sector_traces(first) + [ireland], frames=f
 play_args = [None, dict(frame=[dict(duration=d, redraw=True) for d in durations],
                         transition=dict(duration=0), fromcurrent=True, mode="immediate")]
 fig.update_layout(
-    title=dict(text=("<b>Ireland's Hidden Import Dependencies: Uncovering the Countries That Power Critical Supply Chains</b>"
-                     "<br><span style='font-size:16px;color:#3d4249'>Eight critical import sectors, "
+    # Plotly never wraps a title, so long titles are split into lines by hand
+    title=dict(text=("<b>Ireland's Hidden Import Dependencies</b>"
+                     "<br><span style='font-size:19px'>Uncovering the countries that power critical supply chains</span>"
+                     "<br><span style='font-size:15px;color:#3d4249'>Eight critical import sectors, "
                      "October 2025 to September 2026. Darker colour means a supplier sends far more than "
                      "its share of world GDP would predict.</span>"),
                x=0.012, xanchor="left", y=0.975, yanchor="top", font=dict(family=SERIF, size=27, color=NAVY)),
     annotations=panel(first) + STATIC,
     dragmode="pan",  # drag rotates the globe (a table trace otherwise switches this to zoom)
     paper_bgcolor=PAPER, plot_bgcolor=PAPER, font=dict(family=FONT, color=INK),
-    width=1280, height=840, margin=dict(l=20, r=30, t=105, b=145),
+    autosize=True,  # fill the browser window (size set by the page, see write_html below)
+    margin=dict(l=20, r=30, t=128, b=145),
     hoverlabel=dict(bgcolor="#ffffff", bordercolor="#c9cdd2", font=dict(family=FONT, size=13, color=INK)),
     geo=dict(projection=dict(type="orthographic", rotation=dict(lon=c0[0], lat=GLOBE_LAT, roll=0), scale=1.0),
              domain=dict(x=[0.0, 0.60], y=[0.10, 1.0]),
@@ -308,7 +311,7 @@ fig.update_layout(
                                dict(label="Flat map", method="relayout",
                                     args=[{"geo.projection.type": "natural earth",
                                            "geo.projection.rotation.lat": 0}])])],
-    sliders=[dict(active=0, x=0.25, y=-0.12, len=0.75, xanchor="left", yanchor="top", pad=dict(t=0),
+    sliders=[dict(active=0, x=0.25, y=-0.12, len=0.72, xanchor="left", yanchor="top", pad=dict(t=0),
                   currentvalue=dict(visible=False),
                   bgcolor="#ffffff", bordercolor="#c9cdd2", activebgcolor=NAVY, tickcolor="#c9cdd2",
                   font=dict(family=FONT, size=12.5, color=INK2),
@@ -320,14 +323,19 @@ fig.update_layout(
 
 out = "viz/ireland_import_dependencies.html"
 fig.write_html(out, include_plotlyjs=True, full_html=True, auto_play=False,
-               config=dict(displaylogo=False, scrollZoom=False, modeBarButtonsToRemove=["select2d", "lasso2d"]))
+               default_width="100%", default_height="100vh",
+               config=dict(displaylogo=False, scrollZoom=False, responsive=True,
+                           modeBarButtonsToRemove=["select2d", "lasso2d"]))
 
 # Offline: embed the world outline instead of letting plotly fetch it from cdn.plot.ly
 with open("assets/world_110m.json", encoding="utf-8") as f:
     topo = f.read()
 with open(out, encoding="utf-8") as f:
     html = f.read()
-html = html.replace("<head>", "<head><meta charset='utf-8'><title>Ireland's hidden import dependencies</title>"
+# The chart fills the window; below a minimum size the page scrolls instead of squashing the panel.
+PAGE_CSS = ("<style>html,body{margin:0;padding:0;background:#ffffff}"
+            ".plotly-graph-div{min-width:1150px;min-height:820px}</style>")
+html = html.replace("<head>", "<head><meta charset='utf-8'><title>Ireland's hidden import dependencies</title>" + PAGE_CSS +
                     "<script>window.PlotlyGeoAssets={topojson:{world_110m:" + topo + "}};</script>", 1)
 with open(out, "w", encoding="utf-8") as f:
     f.write(html)
